@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: doc
 title: Yoi to Ake プライバシーポリシー
 ---
 

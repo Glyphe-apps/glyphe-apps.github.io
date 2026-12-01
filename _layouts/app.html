@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="eyebrow">{{ page.eyebrow }}</div>
+  <h1>{{ page.headline | replace: '|', '<br>' }}</h1>
+  <p class="lead">{{ page.lead | replace: '|', '<br>' }}</p>
+  <div class="tiles">
+    <a href="{{ page.store }}">App Store</a>
+    <a href="{{ page.support }}">サポート</a>
+    <a href="{{ page.privacy }}">プライバシー</a>
+  </div>
+</section>
+
+{% for c in page.chapters %}
+<section class="chapter{% if forloop.index0 modulo 2 == 1 %} rev{% endif %}">
+  <div class="text">
+    <div class="num">0{{ forloop.index }} — {{ page.name | upcase }}</div>
+    <h2>{{ c.title | replace: '|', '<br>' }}</h2>
+    <p>{{ c.text }}</p>
+    {% if forloop.first %}<div class="app"><b>{{ page.name }}</b><a class="btn" href="{{ page.store }}">App Store</a></div>{% endif %}
+  </div>
+  <div class="panel">
+    {% if c.img %}
+    <div class="shot{% unless c.wide %} phone{% endunless %}"><img src="{{ c.img }}" alt="{{ c.alt | default: c.title }}"></div>
+    {% if c.cap %}<div class="cap">{{ c.cap }}</div>{% endif %}
+    {% else %}
+    <div class="frame-empty">{{ page.name | upcase }}</div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+
+{{ content }}
+
+<section class="panel promise">
+  <div><div class="k">PROMISE 1</div><h3>広告なし</h3><p>画面に広告は出ません。解析や追跡の仕組みも入れていません。</p></div>
+  <div><div class="k">PROMISE 2</div><h3>アカウント不要</h3><p>登録もログインも要りません。入れたら、すぐ使えます。</p></div>
+  <div><div class="k">PROMISE 3</div><h3>端末の外へ出さない</h3><p>{{ page.promise3 | default: '入力した内容は、あなたの iPhone の中だけで扱います。' }}</p></div>
+</section>
+
+<section class="panel get">
+  <h3>{{ page.name }}</h3>
+  <div class="links">
+    <a class="btn" href="{{ page.store }}">App Store で見る</a>
+    <a class="link" href="{{ page.support }}">サポート</a>
+    <a class="link" href="{{ page.privacy }}">プライバシーポリシー</a>
+  </div>
+</section>

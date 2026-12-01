@@ -1,0 +1,24 @@
+---
+layout: app
+title: Karioki
+name: Karioki
+eyebrow: TEMPORARY KEEPER
+headline: "あとで消す写真は、|ここへ。"
+lead: "スクリーンショットや写真・動画を、カメラロールとは別に仮置き。|期限が来たら、自動で削除します。"
+store: "https://apps.apple.com/jp/app/karioki/id6825285499"
+support: "/karioki/support/"
+privacy: "/karioki/privacy/"
+promise3: "写真・動画は、端末の中にだけ保管します。外部のサーバーには送信しません。"
+chapters:
+  - title: "期限つきで、|仮置き。"
+    text: "保管するときに期限を決めます。期限が過ぎた項目は一覧に出なくなり、アプリを開いたときに実際に削除されます。削除したものは、元に戻せません。"
+    alt: "Karioki の一覧"
+    img: "/karioki/img/karioki-duo.png"
+  - title: "共有メニューから、|そのまま保管。"
+    text: "写真やスクリーンショットの共有メニューから、Karioki を選ぶだけ。カメラロールを散らかさずに置いておけます。"
+    alt: "共有メニューから保管"
+    img: "/karioki/img/links.png"
+  - title: "画面の文字も、|コピー。"
+    text: "どの画面の文字も、コピーできます。"
+    alt: "画面からコピー"
+---

@@ -1,0 +1,87 @@
+:root{--ground:#0B0F14;--ink:#E8EDF3;--muted:#8A96A6;--ice:#9CC3E6;--line:rgba(156,195,230,.22);--glass:rgba(255,255,255,.045);--frame:#1E2630}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN",-apple-system,"SF Pro Text",sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+a{color:var(--ice)}
+img{max-width:100%}
+.bg{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.bg i{position:absolute;border-radius:50%;filter:blur(120px);opacity:.55}
+.bg i:nth-child(1){width:620px;height:620px;right:-120px;top:-160px;background:#1F4E79}
+.bg i:nth-child(2){width:520px;height:520px;left:-200px;top:900px;background:#173A5C}
+.bg i:nth-child(3){width:560px;height:560px;right:-100px;top:1700px;background:#1B3F63}
+.wrap{position:relative;z-index:1;max-width:1280px;margin:0 auto}
+header.site{display:flex;align-items:center;justify-content:space-between;padding:28px 80px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.08em;font-size:17px;color:var(--ink);text-decoration:none}
+.mark{width:26px;height:26px;border:3px solid var(--ice);border-radius:8px;position:relative;display:inline-block}
+.mark:after{content:"";position:absolute;left:8px;top:-3px;bottom:-3px;border-left:3px solid var(--ice)}
+nav.site a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:28px}
+nav.site a:hover{color:var(--ink)}
+.hero{padding:110px 80px 90px}
+.hero.small{padding:70px 80px 40px}
+.eyebrow{font-size:13px;letter-spacing:.22em;color:var(--ice);margin-bottom:26px}
+h1{font-size:64px;line-height:1.3;margin:0;font-weight:700;letter-spacing:.01em}
+.lead{font-size:19px;line-height:1.9;color:var(--muted);margin:30px 0 0;max-width:34em}
+.tiles{display:flex;gap:10px;margin-top:44px;flex-wrap:wrap}
+.tiles a,.tiles span{font-size:13px;color:var(--ink);padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--glass);text-decoration:none}
+.chapter{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center;padding:70px 80px}
+.chapter.rev{grid-template-columns:1.25fr 1fr}
+.chapter.rev .text{order:2}
+.num{font-size:13px;letter-spacing:.2em;color:var(--ice)}
+.chapter h2{font-size:38px;line-height:1.4;margin:14px 0 18px;font-weight:700}
+.chapter p{font-size:16px;line-height:1.95;color:var(--muted);margin:0;max-width:24em}
+.app{display:flex;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.app b{font-size:15px;font-weight:600}
+.btn{font-size:13px;color:var(--ground)!important;background:var(--ice);padding:8px 16px;border-radius:999px;font-weight:600;text-decoration:none;display:inline-block}
+.link{font-size:13px;color:var(--ice);text-decoration:none}
+.panel{background:var(--glass);border:1px solid var(--line);border-radius:28px;padding:26px;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.shot{border:8px solid var(--frame);border-radius:30px;overflow:hidden;background:#000}
+.shot img{display:block;width:100%}
+.shot.phone{max-width:300px;margin:0 auto;border-radius:38px}
+.frame-empty{border:1px solid var(--line);border-radius:22px;min-height:220px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;letter-spacing:.2em}
+.cap{font-size:12px;color:var(--muted);text-align:center;margin-top:14px}
+.band{margin:30px 80px 0;padding:36px 50px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.band h3{font-size:22px;margin:0 0 8px}
+.band p{font-size:14px;color:var(--muted);margin:0;line-height:1.8}
+.promise{margin:60px 80px 0;padding:44px 50px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px}
+.promise h3{font-size:17px;margin:0 0 10px}
+.promise p{font-size:14px;line-height:1.8;color:var(--muted);margin:0}
+.promise .k{font-size:12px;letter-spacing:.2em;color:var(--ice);margin-bottom:12px}
+.get{margin:60px 80px 0;padding:40px 50px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.get h3{font-size:22px;margin:0}
+.get .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+footer.site{display:flex;justify-content:space-between;gap:20px;padding:60px 80px 70px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+footer.site a{color:var(--muted);text-decoration:none;margin-right:24px}
+footer.site a:hover{color:var(--ink)}
+/* doc */
+.doc{max-width:760px;margin:0 auto;padding:30px 28px 40px}
+.doc h1{font-size:34px;line-height:1.4;margin:20px 0 24px}
+.doc h2{font-size:23px;margin:46px 0 14px;padding-top:6px}
+.doc h3{font-size:17px;margin:30px 0 8px}
+.doc p,.doc li{font-size:16px;line-height:1.95;color:#C5CED9}
+.doc ul,.doc ol{padding-left:1.4em}
+.doc hr{border:0;border-top:1px solid var(--line);margin:56px 0}
+.doc table{border-collapse:collapse;width:100%;margin:20px 0;font-size:14px;display:block;overflow-x:auto}
+.doc th,.doc td{border:1px solid var(--line);padding:10px 14px;text-align:left;line-height:1.7;color:#C5CED9}
+.doc th{background:var(--glass);color:var(--ink)}
+.doc code{background:var(--glass);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.9em}
+.doc img{border-radius:18px;border:1px solid var(--line);margin:10px 0}
+.doc blockquote{margin:20px 0;padding:6px 20px;border-left:3px solid var(--ice);background:var(--glass);border-radius:0 12px 12px 0}
+.doc strong{color:var(--ink)}
+@media (max-width:760px){
+  header.site{padding:20px 22px}
+  nav.site a{margin-left:16px;font-size:13px}
+  .hero{padding:56px 22px 40px}
+  .hero.small{padding:40px 22px 20px}
+  h1{font-size:38px}
+  .lead{font-size:16px}
+  .chapter,.chapter.rev{grid-template-columns:1fr;gap:28px;padding:44px 22px}
+  .chapter.rev .text{order:0}
+  .chapter h2{font-size:28px}
+  .chapter p{max-width:none}
+  .panel{padding:16px;border-radius:22px}
+  .band,.get{margin:30px 22px 0;padding:26px 24px;flex-direction:column;align-items:flex-start}
+  .promise{margin:40px 22px 0;padding:28px 24px;grid-template-columns:1fr;gap:26px}
+  footer.site{padding:40px 22px 50px;flex-direction:column}
+  footer.site a{display:inline-block;margin-bottom:10px}
+  .doc h1{font-size:28px}
+}
