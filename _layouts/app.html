@@ -13,7 +13,7 @@ layout: default
 </section>
 
 {% for c in page.chapters %}
-<section class="chapter{% if forloop.index0 modulo 2 == 1 %} rev{% endif %}">
+<section class="chapter{% cycle '', ' rev' %}">
   <div class="text">
     <div class="num">0{{ forloop.index }} — {{ page.name | upcase }}</div>
     <h2>{{ c.title | replace: '|', '<br>' }}</h2>
