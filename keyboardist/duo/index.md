@@ -6,7 +6,7 @@ title: Keyboardist for iPhone Duo
 # Keyboardist for iPhone Duo
 
 A Japanese and English keyboard built around moving the cursor — now with a true split layout for iPhone Duo.
-Made by Glyphe, a one-person studio in Japan. No ads, no tracking, no account.
+Made by Glyphē. No ads, no tracking, no account.
 
 ![Two-thumb flick on iPhone Duo](duo-1-en.png)
 ![A different method and size for each side](duo-2-en.png)
