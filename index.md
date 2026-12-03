@@ -56,7 +56,7 @@ title: Glyphē apps
 <div class="text">
 <div class="num">05 — YOI TO AKE</div>
 <h2>「いつやった？」が、<br>ひと目でわかる。</h2>
-<p>家事と用事の記録。前回から何日たったか、次はいつ頃かが分かります。ウィジェットのチェックで、アプリを開かずに記録できます。</p>
+<p>家事・用事・趣味の記録。前回から何日たったか、次はいつ頃かが分かります。ウィジェットのチェックで、アプリを開かずに記録できます。</p>
 <div class="app"><b>Yoi to Ake</b><a class="btn" href="https://apps.apple.com/jp/app/yoi-to-ake/id6833862523">App Store</a><a class="link" href="/yoi-to-ake/">くわしく</a></div>
 </div>
 <div class="pic"><div class="dev phone" data-hop="5"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/yoi-to-ake/img/loop.mp4" poster="/yoi-to-ake/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Yoi to Ake の一覧で、家事・キャンプ・趣味の項目に記録する様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（見本の項目）</div></div>
