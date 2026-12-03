@@ -49,7 +49,7 @@ title: Glyphē apps
 <p>あとで消すスクショや写真を、期限つきで仮置き。期限が来たら、自動で削除します。</p>
 <div class="app"><b>Karioki</b><a class="btn" href="https://apps.apple.com/jp/app/karioki/id6825285499">App Store</a><a class="link" href="/karioki/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev" data-hop="4"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/karioki/img/karioki-duo.png" alt="Karioki の仮置きの画面"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">Duo で開いた画面（見本の写真）</div></div>
+<div class="pic"><div class="dev phone" data-hop="4"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/karioki/img/loop.mp4" poster="/karioki/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Karioki で仮置きした写真の一覧の列を変え、1 枚を開いて閉じる様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（見本の写真）</div></div>
 </section>
 
 <section class="chapter" id="yoi-to-ake" data-stage="3">
