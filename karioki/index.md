@@ -21,4 +21,6 @@ chapters:
   - title: "画面の文字も、|コピー。"
     text: "どの画面の文字も、コピーできます。"
     alt: "画面からコピー"
+    img: "/karioki/img/screen-copy.jpg"
+    cap: "止めた画面から、文字・リンク・電話番号をコピー（アプリの画面）"
 ---
