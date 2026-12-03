@@ -18,8 +18,12 @@ chapters:
     cap: "予定の名前は見本です"
   - title: "Google カレンダーも、|そのまま。"
     text: "iPhone の「カレンダー」に同期されている予定を読みます。Google のアカウントを iPhone に追加していれば、その予定も表示できます。"
-    alt: "Ticklines の設定"
+    alt: "Ticklines の最初の画面"
+    img: "/ticklines/img/google.jpg"
+    cap: "最初の画面に、Google カレンダーを出す手順（アプリの画面）"
   - title: "ウィジェットで、|次の予定へ。"
     text: "中・大のウィジェットでは、右端のボタンで次の予定・前の予定を順に表示します（アプリは開きません）。ウィジェットは、30 分ごとに読み直します。"
     alt: "Ticklines のウィジェット"
+    img: "/ticklines/img/widgets.jpg"
+    cap: "ウィジェットの見本（アプリの画面。予定の名前は見本です）"
 ---
