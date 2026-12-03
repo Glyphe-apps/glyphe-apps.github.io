@@ -19,7 +19,7 @@ title: Glyphē apps
 <p>コピー履歴つきの日本語・英語キーボード。空白キーの長押しや矢印キーで、カーソルを動かせます。無料で使えます。</p>
 <div class="app"><b>Keyboardist</b><a class="btn" href="https://apps.apple.com/jp/app/keyboardist/id6825295043">App Store</a><a class="link" href="/keyboardist/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev" data-hop="1"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/keyboardist/img/loop.mp4" poster="/keyboardist/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="開いた iPhone Duo で、左右に分かれたキーボードのコピー履歴から文を貼る様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">iPhone Duo を開いて（アプリの画面）</div></div>
+<div class="pic"><div class="dev" data-hop="1"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/keyboardist/img/loop.mp4" poster="/keyboardist/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="開いた iPhone Duo で、右のキーボードだけを英字 QWERTY に切り替え、左右で別々の入力方法で打つ様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">iPhone Duo を開いて（アプリの画面）</div></div>
 </section>
 
 <section class="chapter rev" id="time-is-dots" data-stage="1">
