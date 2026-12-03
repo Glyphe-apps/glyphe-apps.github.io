@@ -4,6 +4,13 @@
   var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var has = 'IntersectionObserver' in window;
 
+  /* 動きを減らす設定の人には、章の動画を自動で再生しない（最初のコマの静止画のまま） */
+  if (rm) {
+    [].forEach.call(document.querySelectorAll('video[autoplay]'), function (v) {
+      v.removeAttribute('autoplay'); v.pause();
+    });
+  }
+
   /* 章ごとに 1 回だけ、背景の段階を切り替える（transition は CSS。毎フレームの計算はしない） */
   var secs = [].slice.call(document.querySelectorAll('[data-stage]'));
   if (has && secs.length) {

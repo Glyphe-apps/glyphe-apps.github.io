@@ -59,7 +59,7 @@ title: Glyphē apps
 <p>家事と用事の記録。前回から何日たったか、次はいつ頃かが分かります。ウィジェットのチェックで、アプリを開かずに記録できます。</p>
 <div class="app"><b>Yoi to Ake</b><a class="btn" href="https://apps.apple.com/jp/app/yoi-to-ake/id6833862523">App Store</a><a class="link" href="/yoi-to-ake/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev phone" data-hop="5"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/yoi-to-ake/img/list.png" alt="Yoi to Ake の一覧の画面"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">App Store の画面写真</div></div>
+<div class="pic"><div class="dev phone" data-hop="5"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/yoi-to-ake/img/loop.mp4" poster="/yoi-to-ake/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Yoi to Ake の一覧で、家事・キャンプ・趣味の項目に記録する様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（見本の項目）</div></div>
 </section>
 
 <section class="chapter rev" id="mojicopi" data-stage="3">
@@ -69,7 +69,7 @@ title: Glyphē apps
 <p>今見ている画面の文字を、ボタン 1 回でコピー。外国語は、その場で翻訳します。</p>
 <div class="app"><b>Mojicopi</b><a class="btn" href="https://apps.apple.com/jp/app/mojicopi/id6834931280">App Store</a><a class="link" href="/mojicopi/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev phone" data-hop="6"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/mojicopi/img/select.png" alt="Mojicopi で画面の文字を選ぶ画面"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">App Store の画面写真</div></div>
+<div class="pic"><div class="dev phone" data-hop="6"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/mojicopi/img/loop.mp4" poster="/mojicopi/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mojicopi で画面の文字が光って読み取られ、コピーされる様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（見本の画面）</div></div>
 </section>
 
 <section class="panel band" data-stage="4">
