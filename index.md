@@ -39,7 +39,7 @@ title: Glyphē apps
 <p>カレンダーに入っている予定を、計器の目盛りで。予定と予定のあいだの空き時間が、すぐに分かります。</p>
 <div class="app"><b>Ticklines</b><a class="btn" href="https://apps.apple.com/jp/app/ticklines/id6835742287">App Store</a><a class="link" href="/ticklines/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev" data-hop="3"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/ticklines/img/ticklines-duo.png" alt="Duo で開いた Ticklines"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">予定の名前は見本です</div></div>
+<div class="pic"><div class="dev phone" data-hop="3"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/ticklines/img/loop.mp4" poster="/ticklines/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Ticklines の今日の目盛りをなぞって、過去の時刻の空き時間を見てから、今へ戻る様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（予定の名前は見本です）</div></div>
 </section>
 
 <section class="chapter rev" id="karioki" data-stage="2">
