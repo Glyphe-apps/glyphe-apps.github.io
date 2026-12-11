@@ -4,7 +4,7 @@ layout: default
 <section class="hero" data-stage="0">
   <img class="appicon" src="{{ page.icon }}" alt="{{ page.name }} のアイコン" width="84" height="84">
   <div class="eyebrow">{{ page.eyebrow }}</div>
-  <h1>{{ page.headline | replace: '|', '<br>' }}</h1>
+  <h1 class="fit">{{ page.headline | replace: '|', '<br>' }}</h1>
   <p class="lead">{{ page.lead | replace: '|', '<br>' }}</p>
   <div class="dl">
     {% if page.store_ready %}<a class="btn" href="{{ page.store }}">App Store で見る</a>{% else %}<span class="btn soon">App Store: 近日公開</span>{% endif %}

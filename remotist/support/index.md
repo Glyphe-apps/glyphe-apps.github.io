@@ -23,7 +23,7 @@ Mac 用の無料アプリ「Remotist Host」を入れます。macOS 15 以降が
 Mac の「システム設定」→「プライバシーとセキュリティ」で、Remotist Host に「画面収録」と「アクセシビリティ」を許可してください。許可したあと、Host を終了して、もう一度開きます。
 
 ### つながりません
-- iPhone と Mac が、同じ Wi-Fi につながっていますか。iPhone の「設定」→「Remotist」で、「ローカルネットワーク」がオンですか。
+- iPhone と Mac が、同じ Wi-Fi につながっていますか。iPhone の「設定」アプリで Remotist を開き、「ローカルネットワーク」がオンになっていますか。
 - Mac がスリープしていませんか。同じネットワークの中なら、アプリから Mac を起こせます（Mac の「ネットワーク経由のアクセスでスリープを解除」がオンのとき）。
 - アプリの接続画面で、原因を調べられます。
 
@@ -70,7 +70,7 @@ Install the free Mac app "Remotist Host". It requires macOS 15 or later (tested 
 On the Mac, open System Settings > Privacy & Security and allow Screen Recording and Accessibility for Remotist Host. Then quit Remotist Host and open it again.
 
 ### It won't connect
-- Are your iPhone and Mac on the same Wi-Fi? Is "Local Network" turned on under Settings > Remotist on your iPhone?
+- Are your iPhone and Mac on the same Wi-Fi? Is "Local Network" turned on in Remotist's page in the iPhone Settings app?
 - Is the Mac asleep? On the same network, the app can wake it (when "Wake for network access" is on in the Mac's settings).
 - The app's connection screen can help you find the cause.
 

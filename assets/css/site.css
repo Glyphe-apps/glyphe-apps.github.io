@@ -189,3 +189,30 @@ section[data-stage="4"]{--muted:#BAC4D1}
 .chapter.textonly .text{order:0}
 .chapter.textonly p{max-width:38em}
 @media (max-width:760px){.panel.info{margin:24px 22px 0}.chapter.textonly{padding:30px 22px}}
+/* 見出しは文節（空白・句読点）で折り、助詞だけが次の行に落ちないように */
+h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+/* プライバシー 2 節の表: スマホでは相手ごとの段落に */
+@media (max-width:760px){
+  .comm table,.comm thead,.comm tbody,.comm tr,.comm td{display:block;width:100%}
+  .comm thead{display:none}
+  .comm table{overflow:visible;border:0}
+  .comm tr{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 16px;background:var(--glass)}
+  .comm td{border:0;padding:4px 0}
+  .comm td:first-child{font-size:16px;font-weight:700;color:var(--ink);padding-bottom:8px}
+  .comm td:nth-child(n+2)::before{display:block;font-size:12px;letter-spacing:.12em;color:var(--ice);margin-top:8px}
+  .comm-ja td:nth-child(2)::before{content:"内容"}
+  .comm-ja td:nth-child(3)::before{content:"暗号化"}
+  .comm-en td:nth-child(2)::before{content:"Content"}
+  .comm-en td:nth-child(3)::before{content:"Encryption"}
+}
+@media (max-width:760px){.hero h1.fit{font-size:30px}}
+@media (max-width:760px){
+  .comm-ja3 td:nth-child(2)::before{content:"情報"}
+  .comm-ja3 td:nth-child(3)::before{content:"目的"}
+  .comm-ja4 td:nth-child(2)::before{content:"場所"}
+  .comm-ja4 td:nth-child(3)::before{content:"使う目的"}
+  .comm-en3 td:nth-child(2)::before{content:"Information"}
+  .comm-en3 td:nth-child(3)::before{content:"Purpose"}
+  .comm-en4 td:nth-child(2)::before{content:"Where"}
+  .comm-en4 td:nth-child(3)::before{content:"Purpose"}
+}
