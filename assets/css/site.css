@@ -176,7 +176,7 @@ section[data-stage="4"]{--muted:#BAC4D1}
   #hop.fly i{animation:none!important}
 }
 /* Remotist: 準備中の表示（公開時は a.btn に差し替え） */
-.btn.soon{background:var(--glass);color:var(--muted)!important;border:1px solid var(--line);cursor:default}
+.btn.soon{background:none;color:var(--muted)!important;border:1px dashed var(--line);cursor:default;box-shadow:none}
 .appicon{width:84px;height:84px;border-radius:19px;border:1px solid var(--line);display:block;margin:0 0 22px}
 .dl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:22px}
 .dl small{font-size:12px;color:var(--muted)}

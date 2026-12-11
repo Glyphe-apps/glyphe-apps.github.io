@@ -5,7 +5,7 @@ title: Remotist サポート
 
 # Remotist サポート
 
-Remotist は、Mac のウインドウを 1 枚ずつ、iPhone の形に合わせて操作するアプリです。
+Remotist は、Mac のウインドウを 1 枚ずつ、iPhone の画面に合わせて操作するアプリです。
 
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。件名に「Remotist」と書き、iPhone の機種・iOS のバージョン・Mac の macOS のバージョン・どのような操作で起きたかを添えていただけると、確認しやすくなります。

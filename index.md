@@ -75,9 +75,9 @@ title: Glyphē apps
 <section class="chapter" id="remotist" data-stage="3">
 <div class="text">
 <div class="num">07 — REMOTIST</div>
-<h2>Mac のウインドウを、<br>iPhone の形で。</h2>
-<p>Mac のアプリを、iPhone で快適に操作。使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて映します。MacBook と同じ配列のキーボードとトラックパッドつき。</p>
-<div class="app"><b>Remotist</b><span class="btn soon">近日公開</span><a class="link" href="/remotist/">くわしく</a></div>
+<h2>Mac のウインドウを、<br>iPhone の画面に合わせて。</h2>
+<p>Mac のアプリを、iPhone で快適に操作できます。使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。</p>
+<div class="app"><b>Remotist</b><span class="btn soon">App Store で近日公開</span><a class="link" href="/remotist/">くわしく</a></div>
 </div>
 <div class="pic"><div class="dev phone" data-hop="7"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/remotist/img/icon.png" alt="Remotist のアイコン"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">Mac 用の Remotist Host（無料）と一緒に使います</div></div>
 </section>

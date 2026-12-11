@@ -4,8 +4,8 @@ title: Remotist
 name: Remotist
 icon: "/remotist/img/icon.png"
 eyebrow: REMOTE CONTROL FOR iPHONE
-headline: "Mac のウインドウを、|iPhone の形で。"
-lead: "Mac のアプリを、iPhone で快適に操作。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて映します。"
+headline: "Mac のウインドウを、|iPhone の画面に合わせて。"
+lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。"
 store_ready: false
 store: "https://apps.apple.com/app/id6839102578"
 host_ready: false
@@ -14,11 +14,11 @@ support: "/remotist/support/"
 privacy: "/remotist/privacy/"
 promise3: "データは、あなたの iPhone と Mac のあいだで直接やり取りします。間に入るサーバーはありません。"
 chapters:
-  - title: "ウインドウを 1 枚ずつ、|iPhone の形で。"
+  - title: "ウインドウを 1 枚ずつ、|iPhone の画面に合わせて。"
     text: "Mac の画面をまるごと小さく映すのではなく、使いたいウインドウを 1 枚ずつ、iPhone の縦長の画面に合わせて映します。画面全体の表示にも切り替えられ、2 本指で拡大もできます。"
     cap: "アプリの画面写真は準備中です"
   - title: "MacBook と同じ配列で、|打つ・さわる。"
-    text: "MacBook と同じ配列のキーボード（JIS・US）とトラックパッドで、Mac の前にいるように操作できます。ファンクションキー・Command・Option・Control・矢印キーも使えます。Esc・Tab・Command などの補助キーの列は、修飾キーを 1 回押すと次のキーだけに、2 回押すと固定されます。iPhone のキーボードなら日本語もそのまま入力でき、音声入力にも対応します。"
+    text: "MacBook と同じ配列のキーボード（JIS・US）と、トラックパッドで、Mac の前にいるように操作できます。ファンクションキー・Command・Option・Control・矢印キーも使えます。Esc・Tab・Command などの補助キーの列は、修飾キーを 1 回押すと次のキーだけに、2 回押すと固定されます。iPhone のキーボードなら日本語もそのまま入力でき、音声入力にも対応します。"
   - title: "なぞって、ウインドウを|切り替える。"
     text: "画面下のバーを左右になぞるだけで、ウインドウを切り替えられます。一覧から選ぶこともできます。Dock のアプリの起動や、前面のアプリのメニューバーの実行も、iPhone の画面から。"
   - title: "ファイルも、コピーも、|音も。"
