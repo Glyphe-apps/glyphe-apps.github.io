@@ -257,3 +257,6 @@ footer.site a,footer.site div{text-shadow:0 0 8px rgba(11,15,20,.9)}
 .sky{z-index:0}
 .sky .dawn{background:radial-gradient(120% 38% at 50% 114%,rgba(242,179,140,.17),transparent 62%),radial-gradient(90% 34% at 15% 108%,rgba(154,143,196,.18),transparent 70%)}
 .story .glow{z-index:-1;background:radial-gradient(closest-side,rgba(176,160,214,.16),rgba(240,176,140,.06) 55%,transparent 75%);opacity:1}
+/* 12/12 その 2: 固定の明け方の光と文字が重なっても読めるように（BOSS の iPhone での確認） */
+body[data-stage="4"] .sky .dawn{opacity:.5}
+p,li,h1,h2,h3,h4,dt,dd,td,th,figcaption,.lead,.cap{text-shadow:0 0 3px rgba(6,10,18,.9),0 0 14px rgba(6,10,18,.75)}
