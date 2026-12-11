@@ -7,7 +7,7 @@ title: Glyphē apps
 <div class="eyebrow">APPS FOR iPHONE</div>
 <h2 class="big">点と目盛りで、<br>毎日を見渡す。</h2>
 <p class="lead">時間・予定・文字のための、小さなアプリ。<br>広告も、アカウントもなしで。</p>
-<div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a></div>
+<div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a><a href="#remotist">Remotist</a></div>
 </section>
 
 <span id="apps"></span>
@@ -70,6 +70,16 @@ title: Glyphē apps
 <div class="app"><b>Mojicopi</b><a class="btn" href="https://apps.apple.com/jp/app/mojicopi/id6834931280">App Store</a><a class="link" href="/mojicopi/">くわしく</a></div>
 </div>
 <div class="pic"><div class="dev phone" data-hop="6"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><video src="/mojicopi/img/loop.mp4" poster="/mojicopi/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mojicopi で画面の文字が光って読み取られ、コピーされる様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">アプリの画面（見本の画面）</div></div>
+</section>
+
+<section class="chapter" id="remotist" data-stage="3">
+<div class="text">
+<div class="num">07 — REMOTIST</div>
+<h2>Mac のウインドウを、<br>iPhone の形で。</h2>
+<p>Mac のアプリを、iPhone で快適に操作。使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて映します。MacBook と同じ配列のキーボードとトラックパッドつき。</p>
+<div class="app"><b>Remotist</b><span class="btn soon">近日公開</span><a class="link" href="/remotist/">くわしく</a></div>
+</div>
+<div class="pic"><div class="dev phone" data-hop="7"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr"><img src="/remotist/img/icon.png" alt="Remotist のアイコン"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">Mac 用の Remotist Host（無料）と一緒に使います</div></div>
 </section>
 
 <section class="panel band" data-stage="4">
