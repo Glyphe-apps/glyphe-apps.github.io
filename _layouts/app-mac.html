@@ -1,0 +1,55 @@
+---
+layout: default
+---
+<section class="hero" data-stage="0">
+  <img class="appicon" src="{{ page.icon }}" alt="{{ page.name }} のアイコン" width="84" height="84">
+  <div class="eyebrow">{{ page.eyebrow }}</div>
+  <h1>{{ page.headline | replace: '|', '<br>' }}</h1>
+  <p class="lead">{{ page.lead | replace: '|', '<br>' }}</p>
+  <div class="dl">
+    {% if page.store_ready %}<a class="btn" href="{{ page.store }}">App Store で見る</a>{% else %}<span class="btn soon">App Store: 近日公開</span>{% endif %}
+    {% if page.host_ready %}<a class="btn" href="{{ page.host_dmg }}">Remotist Host（Mac 用・無料）をダウンロード</a>{% else %}<span class="btn soon">Remotist Host（Mac 用・無料）: 準備中</span>{% endif %}
+  </div>
+  <div class="tiles">
+    <a href="#host">Host のダウンロード</a>
+    <a href="{{ page.support }}">サポート</a>
+    <a href="{{ page.privacy }}">プライバシー</a>
+    <a href="#english">English</a>
+  </div>
+</section>
+
+{% for c in page.chapters %}
+<section class="chapter{% cycle '', ' rev' %}" data-stage="{% if forloop.first %}1{% else %}2{% endif %}">
+  <div class="text">
+    <div class="num">0{{ forloop.index }} — {{ page.name | upcase }}</div>
+    <h2>{{ c.title | replace: '|', '<br>' }}</h2>
+    <p>{{ c.text }}</p>
+  </div>
+  <div class="pic">
+    <div class="dev{% unless c.wide %} phone{% endunless %}{% unless c.img %} empty{% endunless %}" data-hop="{{ forloop.index }}"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr">{% if c.img %}<img src="{{ c.img }}" alt="{{ c.alt | default: c.title }}">{% else %}{{ page.name | upcase }}{% endif %}</div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    {% if c.cap %}<div class="cap">{{ c.cap }}</div>{% endif %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="panel get" id="host" data-stage="3">
+  <h3>はじめかた</h3>
+  <p>1. Mac に <b>Remotist Host</b>（無料）をインストールします。<br>
+  2. Mac の「システム設定」→「プライバシーとセキュリティ」で、Remotist Host に「画面収録」と「アクセシビリティ」を許可します。<br>
+  3. iPhone の Remotist で、Mac に表示される QR コードを読み取ります。両方に同じ 6 桁の番号が出ているのを確かめて、Mac で「許可」をクリックします。</p>
+  <div class="links">
+    {% if page.host_ready %}<a class="btn" href="{{ page.host_dmg }}">Remotist Host をダウンロード（.dmg）</a>{% else %}<span class="btn soon">Remotist Host: 準備中</span>{% endif %}
+    {% if page.store_ready %}<a class="btn" href="{{ page.store }}">App Store で見る</a>{% else %}<span class="btn soon">App Store: 近日公開</span>{% endif %}
+    <a class="link" href="{{ page.support }}">サポート</a>
+    <a class="link" href="{{ page.privacy }}">プライバシーポリシー</a>
+  </div>
+  <p class="cap" style="text-align:left;margin-top:16px">動作環境: iPhone は iOS 26 以降。Mac は macOS 15 以降（Apple シリコン搭載の Mac で動作を確認しています）。iPhone と Mac を同じ Wi-Fi につなぎます。</p>
+</section>
+
+{{ content }}
+
+<section class="panel promise" data-stage="3">
+  <div><div class="k">PROMISE 1</div><h3>広告なし</h3><p>画面に広告は出ません。利用状況を集める仕組みも入れていません。</p></div>
+  <div><div class="k">PROMISE 2</div><h3>アカウント不要</h3><p>登録もログインも要りません。</p></div>
+  <div><div class="k">PROMISE 3</div><h3>間にサーバーなし</h3><p>{{ page.promise3 }}</p></div>
+</section>
