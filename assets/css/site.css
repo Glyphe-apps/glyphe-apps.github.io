@@ -245,3 +245,15 @@ footer.site a,footer.site div{text-shadow:0 0 8px rgba(11,15,20,.9)}
 /* トップの見出し（12/12）: 「あったら良いな」を、を 1 行に保つ */
 .big .nb{white-space:nowrap}
 @media (max-width:430px){.big.tagline{font-size:min(36px,8.6vw)}}
+
+/* 冒頭（12/12）: ロゴ・見出し・タグラインは、開いた直後から最終の姿で出す（空白から始めない）。
+   動きは、その上に重なる「目盛り・キー・走査の枠」だけ。文字の層は 1 枚だけにして、二重にずれて見えないようにする。 */
+.story .kl{display:none}
+.story .lg,.story .ltr,.story .tag,.story .glow{animation:none!important;opacity:1}
+.story .glow{opacity:.5}
+.story .keys{animation-name:keyrow2}
+@keyframes keyrow2{0%,44%{opacity:0;transform:none}49%,82%{opacity:.4;transform:none}100%{opacity:0;transform:scale(.3)}}
+/* 装飾の光（12/12）: 文字より後ろ・かつ文字の読める濃さに。明け方の光は下端だけにうっすら（本文の背景が WCAG AA 4.5:1 を割らないように） */
+.sky{z-index:0}
+.sky .dawn{background:radial-gradient(120% 38% at 50% 114%,rgba(242,179,140,.17),transparent 62%),radial-gradient(90% 34% at 15% 108%,rgba(154,143,196,.18),transparent 70%)}
+.story .glow{z-index:-1;background:radial-gradient(closest-side,rgba(176,160,214,.16),rgba(240,176,140,.06) 55%,transparent 75%);opacity:1}
