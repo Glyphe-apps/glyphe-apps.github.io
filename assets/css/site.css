@@ -184,3 +184,8 @@ section[data-stage="4"]{--muted:#BAC4D1}
 .en h2{font-size:23px;margin:0 0 14px}
 .en h3{font-size:17px;margin:26px 0 8px}
 .en p,.en li{font-size:15px;line-height:1.9;color:#C5CED9}
+.panel.info{margin:30px 80px 0}
+.chapter.textonly{grid-template-columns:1fr;padding:40px 80px}
+.chapter.textonly .text{order:0}
+.chapter.textonly p{max-width:38em}
+@media (max-width:760px){.panel.info{margin:24px 22px 0}.chapter.textonly{padding:30px 22px}}

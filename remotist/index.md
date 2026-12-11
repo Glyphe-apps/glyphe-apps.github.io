@@ -29,7 +29,7 @@ chapters:
     text: "家の外から接続するには、Tailscale などの VPN を、iPhone と Mac の両方にご用意ください。モバイル回線では、通信量を抑えた送り方に自動で切り替わります。文字の読みやすさを優先するか、通信量を優先するかも選べます。スリープ中の Mac は、同じネットワークの中から起こせます（Mac の「ネットワーク経由のアクセスでスリープを解除」がオンのとき）。"
 ---
 
-<section class="panel" data-stage="3" style="margin:40px 80px 0">
+<section class="panel info" data-stage="3">
 <h3>セキュリティとプライバシー</h3>
 <ul>
 <li>データは、あなたの iPhone と Mac のあいだで直接やり取りします。間に入るサーバーはなく、アカウントも不要です。</li>
@@ -42,7 +42,7 @@ chapters:
 <p>くわしくは<a href="/remotist/privacy/">プライバシーポリシー</a>をご覧ください。</p>
 </section>
 
-<section class="panel" data-stage="3" style="margin:24px 80px 0">
+<section class="panel info" data-stage="3">
 <h3>料金</h3>
 <p>7 日間、すべての機能を無料でお試しいただけます。自動で課金されることはありません。そのあとは、アプリ内の買い切り（1 回の購入）で使い続けられます。サブスクリプションはありません。Mac 用の Remotist Host は無料です。Mac が手元になくても、アプリの「デモで試す」で動きを確かめられます。</p>
 </section>
