@@ -241,3 +241,4 @@ footer.site a,footer.site div{text-shadow:0 0 8px rgba(11,15,20,.9)}
   .doc table.cards td[data-label]:not(:empty)::before{content:attr(data-label);display:block;font-size:12px;letter-spacing:.08em;color:var(--ice);margin-top:8px}
   .doc table.cards td:empty{display:none}
 }
+@media (max-width:420px){.hero h1{font-size:31px}}
