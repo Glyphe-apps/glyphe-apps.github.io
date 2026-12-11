@@ -4,7 +4,7 @@ title: Keyboardist
 name: Keyboardist
 eyebrow: KEYBOARD FOR iPHONE
 headline: "カーソルを、|自在に動かす。"
-lead: "カーソル操作を大切にした、日本語・英語のキーボード。|コピー履歴つき。無料で使えます。"
+lead: "カーソル操作を大切にした、日本語・英語のキーボード。|コピー履歴つき。無料で始められます。"
 store: "https://apps.apple.com/jp/app/keyboardist/id6825295043"
 support: "/keyboardist/support/"
 privacy: "/keyboardist/privacy/"
@@ -16,7 +16,7 @@ chapters:
     img: "/keyboardist/img/cursor.jpg"
     cap: "空白キーの長押しで、カーソル移動モード（アプリの画面）"
   - title: "コピーしたものを、|あとで選んで貼る。"
-    text: "コピー履歴（文字・画像）は、無料では直近 3 件まで。すべての履歴と定型文は、買い切り（アプリ内課金）で解放できます。広告・サブスクリプションはありません。"
+    text: "コピー履歴（文字・画像）は、無料では直近 3 件までです。すべての履歴と定型文は、買い切り（アプリ内課金）で解放できます。広告・サブスクリプションはありません。"
     img: "/keyboardist/img/duo-2-ja.png"
     alt: "左右で入力方法も大きさも別々に"
     cap: "iPhone Duo で、左右別々の設定（実機の画面）"

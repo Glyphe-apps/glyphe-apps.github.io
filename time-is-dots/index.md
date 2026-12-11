@@ -4,7 +4,7 @@ title: Time is Dots
 name: Time is Dots
 eyebrow: TIME, AS DOTS
 headline: "時間の流れを、|点で。"
-lead: "ロック画面とダイナミックアイランドで、時間の経過が見えます。|数字ではなく、ドットの並びで。"
+lead: "ロック画面とダイナミックアイランドで、時間の経過が見えます。|数字ではなく、ドットの並びで表示します。買い切りのアプリです。"
 store: "https://apps.apple.com/jp/app/time-is-dots/id6831161300"
 support: "/time-is-dots/support/"
 privacy: "/time-is-dots/privacy/"

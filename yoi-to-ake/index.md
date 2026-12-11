@@ -4,14 +4,14 @@ title: Yoi to Ake
 name: Yoi to Ake
 eyebrow: SINCE THE LAST TIME
 headline: "「いつやった？」が、|ひと目でわかる。"
-lead: "くり返す家事や用事を、「最後にやったのはいつか」で記録。|名前は「宵と明け」——1 日の終わりと始まりから。"
+lead: "くり返す家事や用事を、「最後にやったのはいつか」で記録します。|名前は「宵と明け」——1 日の終わりと始まりから。無料で始められます。"
 store: "https://apps.apple.com/jp/app/yoi-to-ake/id6833862523"
 support: "/yoi-to-ake/support/"
 privacy: "/yoi-to-ake/privacy/"
 promise3: "記録は端末の中だけにあります。外部のサーバーとは通信しません。"
 chapters:
   - title: "前回から何日、|次はいつ頃か。"
-    text: "記録・何日前・あと何日・記録の一覧とメモ。項目は無料で 5 個まで。買い切りの解放で、無制限になります。"
+    text: "「3 日前」「あと 4 日」のように、前回からの日数と、目安までの日数が分かります。記録の一覧には、メモも残せます。項目は無料で 5 個まで。買い切りの解放で、無制限になります。"
     alt: "Yoi to Ake の一覧"
     img: "/yoi-to-ake/img/list.png"
   - title: "ウィジェットのチェックで、|その場で記録。"
