@@ -5,7 +5,7 @@ title: Glyphē apps
 
 <section class="intro" data-stage="0">
 <div class="eyebrow">APPS FOR iPHONE</div>
-<h2 class="big">点と目盛りで、<br>毎日を見渡す。</h2>
+<h2 class="big tagline">日常の小さな<br><span class="nb">「あったら良いな」を、</span><br>iPhone アプリに。</h2>
 <p class="lead">時間・予定・文字のための、小さなアプリ。<br>広告も、アカウントもなしで。</p>
 <div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a><a href="#remotist">Remotist</a></div>
 </section>
