@@ -34,8 +34,8 @@ chapters:
     text: "iPhone の写真やファイルを Mac へ送信。Mac の「ダウンロード」や「デスクトップ」のファイルを iPhone で受け取れます。コピーした文字や画像は iPhone と Mac のあいだで共有でき、Mac の音は iPhone で再生できます。ロック中の Mac も、iPhone からパスワードを入力して解除できます。"
     img: "/remotist/img/files-ja.png"
     cap: "Mac のファイルを iPhone で受け取る（アプリの画面）"
-  - title: "折りたたみの iPhone Duo では、|上に窓、下に手。"
-    text: "iPhone Duo では、上の画面に Mac のウインドウ、下の画面にキーボードとトラックパッドを広げて使えます。"
+  - title: "開いた iPhone Duo では、|上にウインドウ、|下にキーボード。"
+    text: "開いた iPhone Duo では、上の画面に Mac のウインドウ、下の画面にキーボードとトラックパッドを広げて使えます。"
   - title: "外出先からも。"
     text: "家の外から接続するには、Tailscale などの VPN を、iPhone と Mac の両方にご用意ください。モバイル回線では、通信量を抑えた送り方に自動で切り替わります。文字の読みやすさを優先するか、通信量を優先するかも選べます。スリープ中の Mac は、同じネットワークの中から起こせます（Mac の「ネットワーク経由のアクセスでスリープを解除」がオンのとき）。"
     img: "/remotist/img/away-ja.png"
@@ -66,7 +66,7 @@ english: "#english"
 <p>Use your Mac apps comfortably from your iPhone. Instead of squeezing your whole screen onto a phone, Remotist shows the Mac window you want, one at a time, fitted to your iPhone.</p>
 <ul>
 <li>Type on a MacBook-layout keyboard (US/JIS) and trackpad, as if you were sitting at your Mac.</li>
-<li>On the foldable iPhone Duo, the Mac window fills the top screen while the keyboard and trackpad spread across the bottom.</li>
+<li>On an unfolded iPhone Duo, the Mac window fills the top screen while the keyboard and trackpad spread across the bottom.</li>
 <li>Swipe the bar at the bottom to switch windows. Open Dock apps and run menu bar items from your iPhone.</li>
 <li>Send photos and files to your Mac, share copied text and images, and play your Mac's sound on your iPhone.</li>
 </ul>
