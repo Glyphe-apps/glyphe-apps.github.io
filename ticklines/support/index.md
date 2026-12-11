@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Ticklines サポート
+english: "#english"
 ---
 
 # Ticklines サポート
@@ -10,7 +11,7 @@ Ticklines は、iPhone のカレンダーにすでに入っている予定を読
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると助かります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -36,14 +37,14 @@ Google などの予定は、iPhone に同期されるまで時間がかかるこ
 
 ---
 
-# Ticklines Support (English)
+# Ticklines Support (English) {#english}
 
 Ticklines reads the events already in your iPhone's calendar and shows them, and the free time between them, on the scale of a gauge. Please add and edit events in your usual calendar app.
 
 ## Contact
 For bug reports and requests, please email us. Your device model, iOS version, and the steps that caused the problem help a lot.
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 ## FAQ
 

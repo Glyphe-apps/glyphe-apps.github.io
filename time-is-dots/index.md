@@ -1,7 +1,7 @@
 ---
 layout: app
 title: Time is Dots
-name: Time is Dots
+appname: Time is Dots
 eyebrow: TIME, AS DOTS
 headline: "時間の流れを、|点で。"
 lead: "ロック画面とダイナミックアイランドで、時間の経過が見えます。|数字ではなく、ドットの並びで表示します。買い切りのアプリです。"

@@ -1,7 +1,7 @@
 ---
 layout: app
 title: Ticklines
-name: Ticklines
+appname: Ticklines
 eyebrow: TODAY, ON A RULER
 headline: "予定と空き時間を、|一本の目盛りで。"
 lead: "iPhone のカレンダーにすでに入っている予定を読み取り、|予定のあいだの空き時間を、計器の目盛りで見せます。買い切りのアプリです。"

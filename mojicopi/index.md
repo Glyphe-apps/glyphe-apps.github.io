@@ -1,7 +1,7 @@
 ---
 layout: app
 title: Mojicopi
-name: Mojicopi
+appname: Mojicopi
 eyebrow: COPY TEXT ON SCREEN
 headline: "画面の文字を、|ボタン 1 回で。"
 lead: "今見ている画面の文字を、ボタン 1 回でコピーできます。|外国語は、その場で翻訳します。買い切りのアプリです。"

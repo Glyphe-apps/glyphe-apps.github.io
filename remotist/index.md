@@ -1,10 +1,10 @@
 ---
 layout: app-mac
 title: Remotist
-name: Remotist
+appname: Remotist
 icon: "/remotist/img/icon.png"
 eyebrow: REMOTE CONTROL FOR iPHONE
-headline: "Mac のウインドウを、|iPhone の画面に合わせて。"
+headline: "Mac のウインドウを、|iPhone の画面に<wbr>合わせて。"
 lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。"
 store_ready: false
 store: "https://apps.apple.com/app/id6839102578"
@@ -14,7 +14,7 @@ support: "/remotist/support/"
 privacy: "/remotist/privacy/"
 promise3: "データは、あなたの iPhone と Mac のあいだで直接やり取りします。間に入るサーバーはありません。"
 chapters:
-  - title: "ウインドウを 1 枚ずつ、|iPhone の画面に合わせて。"
+  - title: "ウインドウを 1 枚ずつ、|iPhone の画面に<wbr>合わせて。"
     text: "Mac の画面をまるごと小さく映すのではなく、使いたいウインドウを 1 枚ずつ、iPhone の縦長の画面に合わせて映します。画面全体の表示にも切り替えられ、2 本指で拡大もできます。"
     cap: "アプリの画面写真は準備中です"
   - title: "MacBook と同じ配列で、|打つ・さわる。"
@@ -27,6 +27,7 @@ chapters:
     text: "iPhone Duo では、上の画面に Mac のウインドウ、下の画面にキーボードとトラックパッドを広げて使えます。"
   - title: "外出先からも。"
     text: "家の外から接続するには、Tailscale などの VPN を、iPhone と Mac の両方にご用意ください。モバイル回線では、通信量を抑えた送り方に自動で切り替わります。文字の読みやすさを優先するか、通信量を優先するかも選べます。スリープ中の Mac は、同じネットワークの中から起こせます（Mac の「ネットワーク経由のアクセスでスリープを解除」がオンのとき）。"
+english: "#english"
 ---
 
 <section class="panel info" data-stage="3">

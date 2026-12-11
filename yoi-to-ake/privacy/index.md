@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Yoi to Ake プライバシーポリシー
+english: "#english"
 ---
 
 # Yoi to Ake プライバシーポリシー
 
 制定日: 2026年11月13日
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Yoi to Ake（以下「本アプリ」）は、くり返す家事や用事を「最後にやったのはいつか」で記録するアプリです。
 
@@ -50,9 +51,9 @@ Yoi to Ake（以下「本アプリ」）は、くり返す家事や用事を「�
 
 ---
 
-# Yoi to Ake Privacy Policy (English)
+# Yoi to Ake Privacy Policy (English) {#english}
 
-Effective: November 13, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: November 13, 2026 — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send any of your personal information.**
@@ -60,6 +61,7 @@ Effective: November 13, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail
 - The app has **no ads, no analytics, and no tracking**.
 
 ## 2. Information stored on your device
+
 | Information | Purpose |
 |---|---|
 | Items you create (name, interval, icon, color) | To show them in the app and widgets |

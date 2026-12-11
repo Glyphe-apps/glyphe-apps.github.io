@@ -60,3 +60,16 @@
   window.addEventListener('load', again);
   [].forEach.call(document.images, function (im) { if (!im.complete) im.addEventListener('load', again); });
 })();
+
+/* 表: スマホでは 1 行ずつのカードにするため、各セルに見出しの名前を付ける（.comm は CSS 側で対応済み） */
+(function () {
+  [].forEach.call(document.querySelectorAll('.doc table'), function (t) {
+    if (t.closest && t.closest('.comm')) return;
+    var heads = [].map.call(t.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+    if (!heads.length) return;
+    t.classList.add('cards');
+    [].forEach.call(t.querySelectorAll('tbody tr'), function (tr) {
+      [].forEach.call(tr.children, function (td, i) { if (i > 0 && heads[i]) td.setAttribute('data-label', heads[i]); });
+    });
+  });
+})();

@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Ticklines プライバシーポリシー
+english: "#english"
 ---
 
 # Ticklines プライバシーポリシー
 
 制定日: 2026年11月19日
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Ticklines（以下「本アプリ」）は、iPhone のカレンダーにすでに入っている予定を読み取り、予定と予定のあいだの空き時間を、計器の目盛りで見せるアプリです。
 
@@ -53,9 +54,9 @@ Ticklines（以下「本アプリ」）は、iPhone のカレンダーにすで�
 
 ---
 
-# Ticklines Privacy Policy (English)
+# Ticklines Privacy Policy (English) {#english}
 
-Effective: November 19, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: November 19, 2026 — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Ticklines reads the events already in your iPhone's calendar and shows them, and the free time between them, on the scale of a gauge.
 
@@ -71,6 +72,7 @@ Ticklines reads the events already in your iPhone's calendar and shows them, and
 - You can choose which calendars to show in Settings, and you can turn off calendar access at any time in iPhone Settings > Privacy & Security > Calendars.
 
 ## 3. Information stored on your device
+
 | Information | Purpose |
 |---|---|
 | App settings (calendars to show, waking hours, appearance) | To keep the app working the way you set it |

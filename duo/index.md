@@ -1,6 +1,7 @@
 ---
 layout: default
 title: iPhone Duo に合ったアプリ
+english: "#english"
 ---
 
 <section class="hero" data-stage="0">
@@ -43,7 +44,7 @@ title: iPhone Duo に合ったアプリ
 <section class="panel promise" data-stage="4">
 <div><div class="k">PROMISE 1</div><h3>広告なし</h3><p>画面に広告は出ません。解析や追跡の仕組みも入れていません。</p></div>
 <div><div class="k">PROMISE 2</div><h3>アカウント不要</h3><p>登録もログインも要りません。入れたら、すぐ使えます。</p></div>
-<div><div class="k">PROMISE 3</div><h3>端末の外へ出さない</h3><p>入力した文字も、予定も、あなたの iPhone の中だけで扱います。</p></div>
+<div><div class="k">PROMISE 3</div><h3>サーバーへ送らない</h3><p>入力した文字も、予定も、私たちのサーバーには送りません。あなたの iPhone の中だけで扱います。</p></div>
 </section>
 
 <main class="doc" id="english" lang="en" markdown="1">
@@ -56,6 +57,6 @@ Apps by Glyphē, designed for the wide screen of an open iPhone Duo. No ads, no 
 - **Time is Dots** — your day, month and year as dots, spread wide across the open screen. [App Store](https://apps.apple.com/app/id6831161300)
 - **Ticklines** — today's events and free time on a single ruler, filling the open screen. [App Store](https://apps.apple.com/app/id6835742287)
 
-Contact: Glyphe.info@gmail.com
+Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 </main>

@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Karioki サポート
+english: "#english"
 ---
 
 # Karioki サポート
@@ -10,7 +11,7 @@ Karioki は、スクリーンショットや写真・動画を、カメラロー
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると、確認しやすくなります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -33,14 +34,14 @@ Karioki は、スクリーンショットや写真・動画を、カメラロー
 
 ---
 
-# Karioki Support (English)
+# Karioki Support (English) {#english}
 
 Karioki keeps screenshots, photos, and videos for a while, separate from your camera roll, and deletes them automatically when they expire. It can also copy text from any screen.
 
 ## Contact
 For bug reports or requests, please email us. Including your device model, iOS version, and what you did helps us check the issue.
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 Provider: Glyphe
 

@@ -75,7 +75,7 @@ title: Glyphē apps
 <section class="chapter" id="remotist" data-stage="3">
 <div class="text">
 <div class="num">07 — REMOTIST</div>
-<h2>Mac のウインドウを、<br>iPhone の画面に合わせて。</h2>
+<h2>Mac のウインドウを、<br>iPhone の画面に<wbr>合わせて。</h2>
 <p>Mac のアプリを、iPhone で快適に操作できます。使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドも使えます。7 日間の無料体験のあと、買い切りで使い続けられます。</p>
 <div class="app"><b>Remotist</b><span class="btn soon">App Store で近日公開</span><a class="link" href="/remotist/">くわしく</a></div>
 </div>

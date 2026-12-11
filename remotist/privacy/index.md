@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Remotist プライバシーポリシー
+english: "#english"
 ---
 
 # Remotist プライバシーポリシー
 
 制定日: 2026年12月（公開日に確定）  
 提供者: Glyphe（以下「提供者」）  
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Remotist（iPhone 用）と Remotist Host（Mac 用）（以下あわせて「本アプリ」）は、Mac を iPhone から操作するためのアプリです。本アプリにおける情報の取り扱いを、以下のとおりお知らせします。
 
@@ -80,7 +81,7 @@ Remotist（iPhone 用）と Remotist Host（Mac 用）（以下あわせて「�
 
 ## 8. お問い合わせ
 
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ---
 
@@ -88,7 +89,7 @@ Glyphe.info@gmail.com
 
 # Remotist Privacy Policy (English)
 
-Effective: December 2026 (exact date to be set at release) — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: December 2026 (exact date to be set at release) — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send your screen, what you type, your files, or your clipboard.** Our servers receive none of it.
@@ -151,4 +152,4 @@ The app collects no personal information from anyone, regardless of age.
 If this policy changes, we will update this page and its date.
 
 ## 8. Contact
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

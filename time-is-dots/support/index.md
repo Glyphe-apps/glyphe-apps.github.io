@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Time is Dots サポート
+english: "#english"
 ---
 
 # Time is Dots サポート
@@ -10,7 +11,7 @@ Time is Dots は、時間の流れを点で表示するアプリです。
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると助かります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -39,14 +40,14 @@ iPhone の『設定』>『Time is Dots』で、『ライブアクティビティ
 
 ---
 
-# Time is Dots Support (English)
+# Time is Dots Support (English) {#english}
 
 Time is Dots shows the passing of time as dots.
 
 ## Contact
 For bug reports or requests, please email us. Including your device model, iOS version, and what you did helps us a lot.
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 Provider: Glyphe
 

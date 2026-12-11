@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Mojicopi サポート
+english: "#english"
 ---
 
 # Mojicopi サポート
@@ -10,7 +11,7 @@ Mojicopi は、今見ている画面の文字を、ボタン 1 回でコピー�
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると助かります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -35,12 +36,12 @@ Mojicopi は、今見ている画面の文字を、ボタン 1 回でコピー�
 
 ---
 
-# Mojicopi Support
+# Mojicopi Support {#english}
 
 Mojicopi lets you copy the text on your screen with one button, and translate it right where it is.
 
 ## Contact
-**Glyphe.info@gmail.com** — please include your device, iOS version, and the steps that caused the issue.
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)** — please include your device, iOS version, and the steps that caused the issue.
 
 ## Setup
 1. In the Shortcuts app, create a new shortcut.

@@ -10,7 +10,7 @@ Digital art は、写真をドット絵・モザイク風の絵に変換する�
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると、確認しやすくなります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 

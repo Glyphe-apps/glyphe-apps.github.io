@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Remotist サポート
+english: "#english"
 ---
 
 # Remotist サポート
@@ -10,7 +11,7 @@ Remotist は、Mac のウインドウを 1 枚ずつ、iPhone の画面に合わ
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。件名に「Remotist」と書き、iPhone の機種・iOS のバージョン・Mac の macOS のバージョン・どのような操作で起きたかを添えていただけると、確認しやすくなります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -57,7 +58,7 @@ Remotist lets you use your Mac windows from your iPhone, one at a time, fitted t
 ## Contact
 For bug reports or requests, please email us with "Remotist" in the subject. Including your iPhone model, iOS version, macOS version, and what you did helps us check the issue.
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 Provider: Glyphe
 

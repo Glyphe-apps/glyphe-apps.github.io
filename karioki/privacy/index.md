@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Karioki プライバシーポリシー
+english: "#english"
 ---
 
 # Karioki プライバシーポリシー
 
 制定日: 2026年10月28日（改定: 2026年11月15日）
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Karioki（以下「本アプリ」）は、スクリーンショットや写真・動画を、カメラロールとは別に一時的に保管し、期限が来たら自動で削除するアプリです。本アプリにおける情報の取り扱いを、以下のとおりお知らせします。
 
@@ -69,13 +70,13 @@ Karioki（以下「本アプリ」）は、スクリーンショットや写真�
 
 ## 8. お問い合わせ
 
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ---
 
-# Karioki Privacy Policy (English)
+# Karioki Privacy Policy (English) {#english}
 
-Effective: October 28, 2026 (updated November 15, 2026) — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: October 28, 2026 (updated November 15, 2026) — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send your photos, videos, or personal information.**
@@ -84,6 +85,7 @@ Effective: October 28, 2026 (updated November 15, 2026) — Provider: Glyphe —
 - Stored photos, videos, links, and related information stay **only on your device**.
 
 ## 2. Information stored on your device
+
 | Information | Purpose |
 |---|---|
 | Stored photos and videos | To keep them for a while. **They are deleted automatically when they expire.** |
@@ -124,4 +126,4 @@ The app collects no personal information from anyone, regardless of age.
 If this policy changes, we will update this document and its date.
 
 ## 8. Contact
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Time is Dots プライバシーポリシー
+english: "#english"
 ---
 
 # Time is Dots プライバシーポリシー
 
 制定日: 2026年11月7日
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Time is Dots（以下「本アプリ」）は、時間の流れを点で表示するアプリです。
 
@@ -44,9 +45,9 @@ Time is Dots（以下「本アプリ」）は、時間の流れを点で表示�
 
 ---
 
-# Time is Dots Privacy Policy (English)
+# Time is Dots Privacy Policy (English) {#english}
 
-Effective: November 7, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: November 7, 2026 — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send any of your personal information.**
@@ -54,6 +55,7 @@ Effective: November 7, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail.
 - The app has **no ads, no analytics, and no tracking**.
 
 ## 2. Information stored on your device
+
 | Information | Purpose |
 |---|---|
 | App settings (time range, colors, display options) | To keep the app working the way you set it |

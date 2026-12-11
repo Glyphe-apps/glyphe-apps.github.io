@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Keyboardist プライバシーポリシー
+english: "#english"
 ---
 
 # Keyboardist プライバシーポリシー
 
 制定日: 2026年10月28日（改定: 2026年11月12日）
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Keyboardist（以下「本アプリ」）は、日本語・英語のキーボードアプリです。本アプリにおける情報の取り扱いを、以下のとおりお知らせします。
 
@@ -27,7 +28,7 @@ Keyboardist（以下「本アプリ」）は、日本語・英語のキーボー
 | 変換の学習データ | よく使う変換を、上位に出すため | 「学習」の設定で、オン・オフできます |
 | ユーザー辞書 | 利用者が登録した単語を、変換に使うため | |
 | 定型文・カスタムタブ | 利用者が作ったものを、キーボードで使うため | |
-| コピー履歴（文字） | コピーした文字を、あとで入力しやすくするため | **フルアクセスをオンにし、設定で有効にしたときだけ**。最大 50 件。パスワード管理アプリなどが「機密」と印を付けたコピーは、保存しません。履歴タブから、削除できます |
+| コピー履歴（文字） | コピーした文字を、あとで入力しやすくするため | **フルアクセスをオンにし、設定で有効にしたときだけ**。最大 50 件（無料は直近 3 件まで。買い切りの解放で最大 50 件）。パスワード管理アプリなどが「機密」と印を付けたコピーは、保存しません。履歴タブから、削除できます |
 | コピー履歴（画像） | コピーした画像（スクリーンショット・写真）を、あとで貼り付けやすくするため | **フルアクセスをオンにし、設定で有効にしたときだけ**。最大 20 枚・合計 50MB。保存から 3 日（設定で変更可）で自動で削除。固定した画像は残ります。設定から、すべて削除できます |
 | 設定 | キーボードの見た目や動作を、保つため | |
 
@@ -66,13 +67,13 @@ iOS の画面には、「キーボードに入力したすべての内容を、�
 
 ## 9. お問い合わせ
 
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ---
 
-# Keyboardist Privacy Policy (English)
+# Keyboardist Privacy Policy (English) {#english}
 
-Effective: October 28, 2026 (updated November 12, 2026) — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: October 28, 2026 (updated November 12, 2026) — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send what you type or any personal information.**
@@ -81,12 +82,13 @@ Effective: October 28, 2026 (updated November 12, 2026) — Provider: Glyphe —
 - What you type and what the app stores stay **only on your device**.
 
 ## 2. Information stored on your device
+
 | Information | Purpose | Notes |
 |---|---|---|
 | Conversion learning data | To rank frequent conversions higher | Can be turned on or off in settings |
 | User dictionary | To use words you registered | |
 | Custom phrases and tabs | To use what you created on the keyboard | |
-| Clipboard history (text) | To type copied text again easily | **Only with Full Access on and history enabled.** Up to 50 items. Copies marked as sensitive (for example, by password managers) are not saved. You can delete items. |
+| Clipboard history (text) | To type copied text again easily | **Only with Full Access on and history enabled.** Up to 50 items (the latest 3 for free; up to 50 after the one-time unlock). Copies marked as sensitive (for example, by password managers) are not saved. You can delete items. |
 | Clipboard history (images) | To paste copied screenshots and photos easily | **Only with Full Access on and enabled in settings.** Up to 20 images, 50 MB in total. Deleted automatically after 3 days (adjustable); pinned images are kept. You can delete all from settings. |
 | Settings | To keep the keyboard looking and working the way you set it | |
 
@@ -114,4 +116,4 @@ Keyboardist is based on open-source software including **azooKey** (MIT License,
 If this policy changes, we will update this document and its date.
 
 ## 9. Contact
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

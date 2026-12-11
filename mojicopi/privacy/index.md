@@ -1,13 +1,14 @@
 ---
 layout: doc
 title: Mojicopi プライバシーポリシー
+english: "#english"
 ---
 
 # Mojicopi プライバシーポリシー
 
 制定日: 2026年11月15日
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Mojicopi（以下「本アプリ」）は、今見ている画面の文字を読み取り、コピーや翻訳をするアプリです。本アプリにおける情報の取り扱いを、以下のとおりお知らせします。
 
@@ -23,6 +24,7 @@ Mojicopi（以下「本アプリ」）は、今見ている画面の文字を読
 翻訳は、Apple の翻訳の仕組み（Translation）を使い、**端末の中で**行います。訳す文字を、提供者や外部のサーバーへ送ることはありません。初めて使う言語では、iOS が、翻訳用の言語データを Apple から取得することがあります（iOS の機能で、本アプリは関与しません）。
 
 ## 4. 端末の中に保存される情報
+
 | 情報 | 目的 |
 |---|---|
 | アプリの設定（訳す先の言語・選んだあとの動作・光の演出） | アプリの動作を保つため |
@@ -39,13 +41,13 @@ Mojicopi（以下「本アプリ」）は、今見ている画面の文字を読
 内容を変更するときは、この文書を更新し、更新日を記します。
 
 ## 8. お問い合わせ
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ---
 
-# Mojicopi Privacy Policy (English)
+# Mojicopi Privacy Policy (English) {#english}
 
-Effective: November 15, 2026 — Provider: Glyphe — Contact: Glyphe.info@gmail.com
+Effective: November 15, 2026 — Provider: Glyphe — Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ## 1. Summary
 - **We do not collect, receive, or send your screen, text, or personal information.**
@@ -59,6 +61,7 @@ The screen image passed from Shortcuts is read **on your device** (text recognit
 Translation uses Apple’s Translation framework and runs **on your device**. The text is never sent to us or to any server. For a new language, iOS may download language data from Apple (an iOS feature; the app is not involved).
 
 ## 4. Information stored on your device
+
 | Information | Purpose |
 |---|---|
 | App settings (target language, action after selecting, light effect) | To keep the app working the way you set it |
@@ -75,4 +78,4 @@ The app collects no personal information from anyone, regardless of age.
 If this policy changes, we will update this document and its date.
 
 ## 8. Contact
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

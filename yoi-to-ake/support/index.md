@@ -1,6 +1,7 @@
 ---
 layout: doc
 title: Yoi to Ake サポート
+english: "#english"
 ---
 
 # Yoi to Ake サポート
@@ -10,7 +11,7 @@ Yoi to Ake は、くり返す家事や用事を「最後にやったのはいつ
 ## お問い合わせ
 不具合のご報告やご要望は、メールでお寄せください。機種・iOS のバージョン・どのような操作で起きたかを添えていただけると助かります。
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 提供者: Glyphe
 
@@ -39,14 +40,14 @@ iPhone の「設定」>「通知」>「Yoi to Ake」で、通知がオンにな�
 
 ---
 
-# Yoi to Ake Support (English)
+# Yoi to Ake Support (English) {#english}
 
 Yoi to Ake keeps track of when you last did the things you do again and again. The name comes from *yoi* (evening) and *ake* (dawn) — the end and the start of a day.
 
 ## Contact
 For bug reports and requests, please email us. Your device model, iOS version, and the steps that caused the problem help a lot.
 
-**Glyphe.info@gmail.com**
+**[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)**
 
 ## FAQ
 

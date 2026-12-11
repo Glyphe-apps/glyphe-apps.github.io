@@ -16,7 +16,7 @@ img{max-width:100%}
 .sky .dawn{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease;background:radial-gradient(120% 55% at 50% 112%,rgba(242,179,140,.30),transparent 62%),radial-gradient(90% 50% at 15% 105%,rgba(154,143,196,.34),transparent 70%)}
 body[data-stage="3"] .sky .dawn{opacity:.4}
 body[data-stage="4"] .sky .dawn{opacity:1}
-.wrap{position:relative;z-index:1;max-width:1280px;margin:0 auto}
+.wrap{position:relative;z-index:1;max-width:1280px;margin:0 auto;overflow-x:clip}
 /* 頭 */
 header.site{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 80px}
 .logo{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.08em;font-size:17px;color:var(--ink);text-decoration:none}
@@ -215,4 +215,29 @@ h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
   .comm-en3 td:nth-child(3)::before{content:"Purpose"}
   .comm-en4 td:nth-child(2)::before{content:"Where"}
   .comm-en4 td:nth-child(3)::before{content:"Purpose"}
+  .comm-p td:nth-child(2)::before{content:"端末の外との通信"}
+  .comm-p td:nth-child(3)::before{content:"端末の中で扱うもの"}
+  .comm-p td:nth-child(4)::before{content:"例外・補足"}
+}
+/* 狭いスマホ（360 前後）でも、見出しを文節で折る・行末に 1 字だけ残さない */
+p,li{text-wrap:pretty}
+@media (max-width:400px){.hero h1.fit{font-size:25px}.chapter h2{font-size:25px}}
+/* ヘッダー: スマホでも 1 行に */
+@media (max-width:760px){nav.site{flex-wrap:nowrap;gap:0 11px}nav.site a{font-size:12px;white-space:nowrap}}
+/* フッター: 背景の淡い光の上でも、文字が読めるように */
+footer.site{background:linear-gradient(to bottom,transparent,rgba(11,15,20,.78) 35%);position:relative;z-index:2}
+footer.site a,footer.site div{text-shadow:0 0 8px rgba(11,15,20,.9)}
+/* トップ: 見出し（キャッチ）は最初から見せる。動きはそのまま */
+.story .tag{animation-delay:calc(.5s - var(--t,0s))}
+
+/* 表（プライバシー・約束）: スマホでは 1 行ずつのカード */
+@media (max-width:760px){
+  .doc table.cards,.doc table.cards thead,.doc table.cards tbody,.doc table.cards tr,.doc table.cards td{display:block;width:100%;box-sizing:border-box}
+  .doc table.cards{overflow:visible;border:0}
+  .doc table.cards thead{display:none}
+  .doc table.cards tr{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 14px;background:var(--glass)}
+  .doc table.cards td{border:0;padding:4px 0;min-height:0}
+  .doc table.cards td:first-child{font-size:16px;font-weight:700;color:var(--ink);padding-bottom:6px}
+  .doc table.cards td[data-label]:not(:empty)::before{content:attr(data-label);display:block;font-size:12px;letter-spacing:.08em;color:var(--ice);margin-top:8px}
+  .doc table.cards td:empty{display:none}
 }

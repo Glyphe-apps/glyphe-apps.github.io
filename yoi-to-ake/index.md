@@ -1,7 +1,7 @@
 ---
 layout: app
 title: Yoi to Ake
-name: Yoi to Ake
+appname: Yoi to Ake
 eyebrow: SINCE THE LAST TIME
 headline: "「いつやった？」が、|ひと目でわかる。"
 lead: "くり返す家事や用事を、「最後にやったのはいつか」で記録します。|名前は「宵と明け」——1 日の終わりと始まりから。無料で始められます。"

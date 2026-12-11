@@ -7,7 +7,7 @@ title: Digital art プライバシーポリシー
 
 制定日: 2026年11月2日
 提供者: Glyphe（以下「提供者」）
-お問い合わせ: Glyphe.info@gmail.com
+お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 Digital art（以下「本アプリ」）は、写真をドット絵・モザイク風の絵に変換するアプリです。本アプリにおける情報の取り扱いを、以下のとおりお知らせします。
 
@@ -53,4 +53,4 @@ Digital art（以下「本アプリ」）は、写真をドット絵・モザイ
 
 ## 8. お問い合わせ
 
-Glyphe.info@gmail.com
+[Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

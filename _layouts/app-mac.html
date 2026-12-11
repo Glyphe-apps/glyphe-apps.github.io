@@ -2,7 +2,7 @@
 layout: default
 ---
 <section class="hero" data-stage="0">
-  <img class="appicon" src="{{ page.icon }}" alt="{{ page.name }} のアイコン" width="84" height="84">
+  <img class="appicon" src="{{ page.icon }}" alt="{{ page.appname }} のアイコン" width="84" height="84">
   <div class="eyebrow">{{ page.eyebrow }}</div>
   <h1 class="fit">{{ page.headline | replace: '|', '<br>' }}</h1>
   <p class="lead">{{ page.lead | replace: '|', '<br>' }}</p>
@@ -19,14 +19,14 @@ layout: default
 </section>
 
 {% for c in page.chapters %}
-<section class="chapter{% cycle '', ' rev' %}{% unless forloop.first %} textonly{% endunless %}" data-stage="{% if forloop.first %}1{% else %}2{% endif %}">
+<section class="chapter{% cycle '', ' rev' %}{% unless c.img %} textonly{% endunless %}" data-stage="{% if forloop.first %}1{% else %}2{% endif %}">
   <div class="text">
-    <div class="num">0{{ forloop.index }} — {{ page.name | upcase }}</div>
+    <div class="num">0{{ forloop.index }} — {{ page.appname | upcase }}</div>
     <h2>{{ c.title | replace: '|', '<br>' }}</h2>
     <p>{{ c.text }}</p>
   </div>
-  {% if forloop.first %}<div class="pic">
-    <div class="dev{% unless c.wide %} phone{% endunless %}{% unless c.img %} empty{% endunless %}" data-hop="{{ forloop.index }}"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr">{% if c.img %}<img src="{{ c.img }}" alt="{{ c.alt | default: c.title }}">{% else %}{{ page.name | upcase }}{% endif %}</div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+  {% if c.img %}<div class="pic">
+    <div class="dev{% unless c.wide %} phone{% endunless %}{% unless c.img %} empty{% endunless %}" data-hop="{{ forloop.index }}"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="46"/></svg><div class="scr">{% if c.img %}<img src="{{ c.img }}" alt="{{ c.alt | default: c.title }}">{% else %}{{ page.appname | upcase }}{% endif %}</div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     {% if c.cap %}<div class="cap">{{ c.cap }}</div>{% endif %}
   </div>{% endif %}
 </section>
