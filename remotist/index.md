@@ -36,6 +36,9 @@ chapters:
     cap: "Mac のファイルを iPhone で受け取る（アプリの画面）"
   - title: "開いた iPhone Duo では、|上にウインドウ、|下にキーボード。"
     text: "開いた iPhone Duo では、上の画面に Mac のウインドウ、下の画面にキーボードとトラックパッドを広げて使えます。"
+    img: "/remotist/img/duo-ja.png"
+    alt: "開いた iPhone Duo で、上に Finder のウインドウ、下に MacBook 配列のキーボード"
+    cap: "開いた iPhone Duo（実機の画面・見本の Mac）"
   - title: "外出先からも。"
     text: "家の外から接続するには、Tailscale などの VPN を、iPhone と Mac の両方にご用意ください。モバイル回線では、通信量を抑えた送り方に自動で切り替わります。文字の読みやすさを優先するか、通信量を優先するかも選べます。スリープ中の Mac は、同じネットワークの中から起こせます（Mac の「ネットワーク経由のアクセスでスリープを解除」がオンのとき）。"
     img: "/remotist/img/away-ja.png"
@@ -75,7 +78,7 @@ english: "#english"
 <h3>Security and privacy</h3>
 <p>Your data travels directly between your iPhone and your Mac, with no server in between and no account. Connections are encrypted with TLS 1.2. Your iPhone's microphone audio is never sent to the Mac: dictation is turned into text on the iPhone, and only the text is sent. No ads and no usage tracking. See the <a href="/remotist/privacy/#english">Privacy Policy</a>.</p>
 <h3>Getting started</h3>
-<p>1. Install Remotist Host (free) on your Mac (download: coming soon).<br>2. On the Mac, allow Screen Recording and Accessibility for Remotist Host in System Settings &gt; Privacy &amp; Security.<br>3. In Remotist on your iPhone, scan the QR code shown on the Mac, check that both screens show the same number, then click Allow on the Mac.</p>
+<p>1. Install Remotist Host (free) on your Mac: <a href="/remotist/download/Remotist-Host.dmg">download Remotist Host (.dmg)</a>.<br>2. On the Mac, allow Screen Recording and Accessibility for Remotist Host in System Settings &gt; Privacy &amp; Security.<br>3. In Remotist on your iPhone, scan the QR code shown on the Mac, check that both screens show the same number, then click Allow on the Mac.</p>
 <h3>Pricing</h3>
 <p>Try every feature free for 7 days. You will never be charged automatically. After that, keep using Remotist with a one-time in-app purchase. No subscription. Remotist Host for Mac is free.</p>
 <h3>Requirements</h3>

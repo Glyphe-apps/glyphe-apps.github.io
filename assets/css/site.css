@@ -260,3 +260,5 @@ footer.site a,footer.site div{text-shadow:0 0 8px rgba(11,15,20,.9)}
 /* 12/12 その 2: 固定の明け方の光と文字が重なっても読めるように（BOSS の iPhone での確認） */
 body[data-stage="4"] .sky .dawn{opacity:.5}
 p,li,h1,h2,h3,h4,dt,dd,td,th,figcaption,.lead,.cap{text-shadow:0 0 3px rgba(6,10,18,.9),0 0 14px rgba(6,10,18,.75)}
+/* 12/12: ピル形のリンクは、明け方の光が通っても読めるように暗い地を敷く */
+.tiles a,.tiles span{background:rgba(10,15,23,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
