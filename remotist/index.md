@@ -8,7 +8,7 @@ headline: "Mac のウインドウを、|iPhone の画面に<wbr>合わせて。"
 lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。"
 store_ready: false
 store: "https://apps.apple.com/app/id6839102578"
-host_ready: false
+host_ready: true
 host_dmg: "/remotist/download/Remotist-Host.dmg"
 support: "/remotist/support/"
 privacy: "/remotist/privacy/"
