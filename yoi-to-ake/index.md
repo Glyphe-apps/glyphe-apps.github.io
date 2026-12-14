@@ -5,7 +5,7 @@ appname: Yoi to Ake
 eyebrow: SINCE THE LAST TIME
 headline: "「いつやった？」が、|ひと目でわかる。"
 lead: "くり返す家事や用事を、「最後にやったのはいつか」で記録します。|名前は「宵と明け」——1 日の終わりと始まりから。無料で始められます。"
-store: "https://apps.apple.com/jp/app/yoi-to-ake/id6833862523"
+store: "https://apps.apple.com/jp/app/yoi-to-ake/id6833862523?pt=129627174&ct=site-yta&mt=8"
 support: "/yoi-to-ake/support/"
 privacy: "/yoi-to-ake/privacy/"
 promise3: "記録は端末の中だけにあります。外部のサーバーとは通信しません。"

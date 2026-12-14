@@ -5,7 +5,7 @@ appname: Time is Dots
 eyebrow: TIME, AS DOTS
 headline: "時間の流れを、|点で。"
 lead: "ロック画面とダイナミックアイランドで、時間の経過が見えます。|数字ではなく、ドットの並びで表示します。買い切りのアプリです。"
-store: "https://apps.apple.com/jp/app/time-is-dots/id6831161300"
+store: "https://apps.apple.com/jp/app/time-is-dots/id6831161300?pt=129627174&ct=site-tid&mt=8"
 support: "/time-is-dots/support/"
 privacy: "/time-is-dots/privacy/"
 promise3: "設定は、端末の中にだけ保存します。外部のサーバーとは通信しません。"

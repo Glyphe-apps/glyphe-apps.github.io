@@ -5,7 +5,7 @@ appname: Mojicopi
 eyebrow: COPY TEXT ON SCREEN
 headline: "画面の文字を、|ボタン 1 回で。"
 lead: "今見ている画面の文字を、ボタン 1 回でコピーできます。|外国語は、その場で翻訳します。買い切りのアプリです。"
-store: "https://apps.apple.com/jp/app/mojicopi/id6834931280"
+store: "https://apps.apple.com/jp/app/mojicopi/id6834931280?pt=129627174&ct=site-mojicopi&mt=8"
 support: "/mojicopi/support/"
 privacy: "/mojicopi/privacy/"
 promise3: "文字の読み取りも翻訳も、端末の中だけで行います。止めた画面は、どこにも保存しません。"

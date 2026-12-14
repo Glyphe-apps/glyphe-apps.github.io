@@ -5,7 +5,7 @@ appname: Keyboardist
 eyebrow: KEYBOARD FOR iPHONE
 headline: "カーソルを、|自在に動かす。"
 lead: "カーソル操作を大切にした、日本語・英語のキーボード。|コピー履歴つき。無料で始められます。"
-store: "https://apps.apple.com/jp/app/keyboardist/id6825295043"
+store: "https://apps.apple.com/jp/app/keyboardist/id6825295043?pt=129627174&ct=site-keyboardist&mt=8"
 support: "/keyboardist/support/"
 privacy: "/keyboardist/privacy/"
 promise3: "入力した文字は、外部のサーバーに送りません。Keyboardist は、外部と通信しません。"

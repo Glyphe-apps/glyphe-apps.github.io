@@ -5,7 +5,7 @@ appname: Ticklines
 eyebrow: TODAY, ON A RULER
 headline: "予定と空き時間を、|一本の目盛りで。"
 lead: "iPhone のカレンダーにすでに入っている予定を読み取り、|予定のあいだの空き時間を、計器の目盛りで見せます。買い切りのアプリです。"
-store: "https://apps.apple.com/jp/app/ticklines/id6835742287"
+store: "https://apps.apple.com/jp/app/ticklines/id6835742287?pt=129627174&ct=site-ticklines&mt=8"
 support: "/ticklines/support/"
 privacy: "/ticklines/privacy/"
 promise3: "予定は読むだけで、書き込み・変更・削除はしません。外部のサーバーとは通信しません。"

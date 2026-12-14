@@ -20,7 +20,7 @@ Made by Glyphē. No ads, no tracking, no account.
 
 The built-in iOS keyboard also splits on iPhone Duo, but it can't mix input methods or size each side separately.
 
-[Download on the App Store](https://apps.apple.com/app/id6825295043) · Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
+[Download on the App Store](https://apps.apple.com/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8) · Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
 
 ---
 
@@ -36,4 +36,4 @@ The built-in iOS keyboard also splits on iPhone Duo, but it can't mix input meth
 - 左右の間に、カーソルを動かすパッドとコピー履歴
 - 半分に折ると、上の画面が縦書きの原稿用紙になる「Duo の執筆台」
 
-[App Store で見る](https://apps.apple.com/jp/app/id6825295043) ・ お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
+[App Store で見る](https://apps.apple.com/jp/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8) ・ お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
