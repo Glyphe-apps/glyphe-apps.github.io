@@ -6,8 +6,8 @@ icon: "/remotist/img/icon.png"
 eyebrow: REMOTE CONTROL FOR iPHONE
 headline: "Mac のウインドウを、|iPhone の画面に<wbr>合わせて。"
 lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。"
-store_ready: false
-store: "https://apps.apple.com/app/id6839102578"
+store_ready: true
+store: "https://apps.apple.com/jp/app/remotist/id6839102578?pt=129627174&ct=site-remotist&mt=8"
 host_ready: true
 host_dmg: "/remotist/download/Remotist-Host.dmg"
 support: "/remotist/support/"
@@ -84,5 +84,5 @@ english: "#english"
 <p>Try every feature free for 7 days. You will never be charged automatically. After that, keep using Remotist with a one-time in-app purchase. No subscription. Remotist Host for Mac is free.</p>
 <h3>Requirements</h3>
 <p>iPhone: iOS 26 or later. Mac: macOS 15 or later (tested on Macs with Apple silicon). Connect your iPhone and Mac to the same Wi-Fi network.</p>
-<p>App Store: coming soon. <a href="/remotist/support/#english">Support</a></p>
+<p><a href="https://apps.apple.com/us/app/remotist/id6839102578?pt=129627174&ct=site-remotist&mt=8">View on the App Store</a> · <a href="/remotist/support/#english">Support</a></p>
 </section>
