@@ -8,7 +8,7 @@ japanese: "/"
 
 <section class="intro" data-stage="0">
 <div class="eyebrow">APPS FOR iPHONE</div>
-<h2 class="big tagline">Small apps for the little things you wish <span class="nb">you had, on iPhone.</span></h2>
+<h2 class="big tagline">Turning small “wish I had that” moments <span class="nb">into iPhone apps.</span></h2>
 <p class="lead">Small apps for time, schedules and text.<br>No ads. No accounts.</p>
 <div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a><a href="#remotist">Remotist</a></div>
 </section>

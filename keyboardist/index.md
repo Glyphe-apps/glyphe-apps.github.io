@@ -8,7 +8,7 @@ lead: "カーソル操作を大切にした、日本語・英語のキーボー�
 store: "https://apps.apple.com/jp/app/keyboardist/id6825295043?pt=129627174&ct=site-keyboardist&mt=8"
 support: "/keyboardist/support/"
 privacy: "/keyboardist/privacy/"
-english: "/keyboardist/duo/en/"
+english: "none"   # 英語ページが無いので、ヘッダーの English を出さない（12/19 BOSS・Muse）
 promise3: "入力した文字は、外部のサーバーに送りません。Keyboardist は、外部と通信しません。"
 chapters:
   - title: "空白キーを長押しで、|カーソルを動かす。"
