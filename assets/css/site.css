@@ -317,10 +317,10 @@ h1,h2,.big,.chapter h2,.hero h1,.doc h1,.doc h2{font-family:"Hiragino Mincho Pro
 
 @media (max-width:760px){.dl .btn{font-size:13px;padding:11px 18px}}
 
-/* ===== トップのヒーロー: 黒地＋点のモチーフ（桃色の光は止める）。body.home はトップだけ。他のページには効かない ===== */
-body.home[data-stage="0"]{--g:#000}
-body.home[data-stage="0"] .sky .dawn{opacity:0}
-body.home[data-stage="0"] .sky i{opacity:0}
+/* ===== トップ: 黒地＋点のモチーフ。下まで黒地（桃色の光・背景の色の変化を止める。BOSS 12/19）。body.home はトップだけ。他のページには効かない ===== */
+body.home[data-stage]{--g:#000}
+body.home[data-stage] .sky .dawn{opacity:0}
+body.home[data-stage] .sky i{opacity:0}
 .hero-story .story .glow{display:none}
 .hero-story{background-color:#000;background-image:radial-gradient(circle,rgba(232,237,243,.34) 1.4px,transparent 1.8px),linear-gradient(to right,transparent 0,transparent 100%);background-size:24px 24px,auto;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent);box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
 .hero-story::before{content:"";position:absolute;inset:0;background:radial-gradient(closest-side,rgba(0,0,0,.92),rgba(0,0,0,.6) 70%,transparent);pointer-events:none}
