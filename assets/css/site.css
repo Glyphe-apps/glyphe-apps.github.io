@@ -356,3 +356,6 @@ body.home[data-stage] .sky i{opacity:0}
 .appcard .app{margin-top:18px}
 @media (max-width:760px){.apps-en{grid-template-columns:1fr;margin:30px 22px 0}}
 .btn{padding-top:10px;padding-bottom:10px;text-align:center;line-height:1.35}
+.btn,.link,.tiles a{text-shadow:none}
+.doc li .btn{display:flex;width:fit-content;margin:10px 0 4px}
+.doc li .link{display:inline-flex;margin:0 0 6px}
