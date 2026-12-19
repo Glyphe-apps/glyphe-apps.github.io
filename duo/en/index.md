@@ -1,0 +1,17 @@
+---
+layout: doc
+lang: en
+title: Apps made for iPhone Duo
+description: Apps by Glyphē, designed for the wide screen of an open iPhone Duo. No ads, no account, nothing leaves your device.
+japanese: "/duo/"
+---
+
+# Apps made for iPhone Duo
+
+Apps by Glyphē, designed for the wide screen of an open iPhone Duo. No ads, no account, nothing leaves your device.
+
+- **Keyboardist** — a split keyboard along the fold: a different input method and size on each side, a cursor pad in the middle. [App Store](https://apps.apple.com/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8) · [More](/keyboardist/duo/)
+- **Time is Dots** — your day, month and year as dots, spread wide across the open screen. [App Store](https://apps.apple.com/app/id6831161300?pt=129627174&ct=duo-tid&mt=8)
+- **Ticklines** — today's events and free time on a single ruler, filling the open screen. [App Store](https://apps.apple.com/app/id6835742287?pt=129627174&ct=duo-ticklines&mt=8)
+
+Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

@@ -262,3 +262,55 @@ body[data-stage="4"] .sky .dawn{opacity:.5}
 p,li,h1,h2,h3,h4,dt,dd,td,th,figcaption,.lead,.cap{text-shadow:0 0 3px rgba(6,10,18,.9),0 0 14px rgba(6,10,18,.75)}
 /* 12/12: ピル形のリンクは、明け方の光が通っても読めるように暗い地を敷く */
 .tiles a,.tiles span{background:rgba(10,15,23,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* ===== 2026-12-19 サイトの見直し（下書き）===== */
+/* A. 冒頭: 桃色の光（.sky .dawn・.story .glow）はそのまま。タグラインだけ、後ろに薄い暗がりを敷いて読みやすく。下の大きな空白を詰める */
+.hero-story{min-height:0;justify-content:flex-start;padding:24px 24px 28px}
+.story .tag{display:inline-block;position:relative;margin:6px 0 0;padding:10px 26px;font-size:20px;font-weight:500;color:#F4F7FB;letter-spacing:.14em;text-shadow:0 0 2px rgba(6,10,18,.95),0 0 12px rgba(6,10,18,.9)}
+.story .tag::before{content:"";position:absolute;inset:-6px -34px;z-index:-1;border-radius:999px;background:radial-gradient(closest-side,rgba(6,10,18,.62),rgba(6,10,18,.38) 60%,transparent);pointer-events:none}
+.cue{margin-top:16px}
+.intro{padding-top:44px}
+/* B. スマホ・見出し・字 */
+/* ② 折り返し: 文節で折る（対応するブラウザ）。非対応でも keep-all＋<wbr> で文節の切れ目だけで折る */
+h1,h2,h3{text-wrap:balance}
+.cap{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
+@supports (word-break:auto-phrase){.lead,.chapter p{word-break:auto-phrase;overflow-wrap:normal}}
+/* ③ 小さい灰色の字のコントラスト */
+.cap{font-size:13px;color:#CBD4DF}
+.num,.eyebrow{color:#B9C4D2}
+.promise .k{color:#B9C4D2}
+/* ④ 見出しの書体: 明朝系にそろえる（ページごとの違いをなくす） */
+h1,h2,.big,.chapter h2,.hero h1,.doc h1,.doc h2{font-family:"Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif;font-weight:700}
+/* C. 写真: 点線の枠の中の余白を減らして、画面を大きく */
+.dev{padding:10px}
+.dev .scr{border-radius:28px}
+.dev .df rect{rx:38px}
+.dev.phone{max-width:330px}
+/* D. ボタン */
+.dl .btn{font-size:14px;padding:11px 22px}
+.app .link{position:relative}
+.app .link::after{content:"";position:absolute;inset:-16px -12px}
+.hero .dl{margin-top:30px}
+.hero .dl + .tiles{margin-top:18px}
+/* E. 英語ページへの切り替え */
+.langsw{display:inline-block;margin:0 0 6px;font-size:14px}
+@media (max-width:760px){
+  /* ① ヘッダーのナビ: 3 つずつ 2 段に。字は 14px・押す高さ 44px */
+  header.site{padding:18px 22px 6px}
+  nav.site{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:30px;row-gap:0;width:100%;flex-wrap:nowrap}
+  nav.site a{font-size:14px;margin:0;padding:12px 0;white-space:nowrap;color:#C0CAD6}
+  .dev{padding:9px}
+  .dev .scr{border-radius:26px}
+  .dev .df rect{rx:35px}
+  .dev.phone{max-width:none}
+  .pic{padding-left:22px}
+  .hero-story{padding:8px 14px 20px}
+  .story .tag{font-size:17px;padding:8px 14px}
+  .story .tag::before{inset:-4px -14px}
+  .intro{padding-top:28px}
+}
+.en h1{font-size:34px;line-height:1.4;margin:20px 0 18px}
+@media (max-width:760px){.en h1{font-size:28px}}
+@media (max-width:760px){.big.tagline{font-size:min(31px,7.9vw)}}
+@media (max-width:400px){.chapter h2{font-size:24px}.hero h1,.hero h1.fit{font-size:27px}}
+@media (max-width:760px){.dl .btn{font-size:13px;padding:11px 18px}}
