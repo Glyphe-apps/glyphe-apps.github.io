@@ -16,4 +16,4 @@ english: "/keyboardist/duo/en/"
 - 左右の間に、カーソルを動かすパッドとコピー履歴
 - 半分に折ると、上の画面が縦書きの原稿用紙になる「Duo の執筆台」
 
-[App Store で見る](https://apps.apple.com/jp/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8) ・ お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
+<a class="btn" href="https://apps.apple.com/jp/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8">App Store で見る</a> ・ お問い合わせ: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

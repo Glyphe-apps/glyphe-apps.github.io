@@ -1,6 +1,6 @@
 <div class="story">
 <div class="glow" aria-hidden="true"></div>
-<svg viewBox="0 0 800 300" role="img" aria-label="一つの点が灯り、点が並んで時間になり、目盛りになり、キーで文字が打たれ、写し取られて、Glyphē のロゴになる">
+<svg viewBox="0 0 800 300" role="img" aria-label="{% if page.lang == 'en' %}A single dot lights up, dots line up into time, then into a ruler; keys type the letters, which are copied into the Glyphē logo{% else %}一つの点が灯り、点が並んで時間になり、目盛りになり、キーで文字が打たれ、写し取られて、Glyphē のロゴになる{% endif %}">
 <g class="ruler">
 <g class="tk p" style="--dx:220px;--i:10;--h:36"><line x1="180" y1="70" x2="180" y2="34"/><line x1="180" y1="70" x2="180" y2="106"/></g>
 <g class="tk p" style="--dx:198px;--i:9;--h:14"><line x1="202" y1="70" x2="202" y2="56"/><line x1="202" y1="70" x2="202" y2="84"/></g>
@@ -47,5 +47,5 @@
 <text class="ltr" x="475.0" y="246" text-anchor="middle" style="--dx:160.0px;--i:5">ē</text>
 <g class="now"><line class="halo" x1="414" y1="132" x2="414" y2="132.01" /><line class="" x1="414" y1="132" x2="414" y2="132.01" /></g>
 </svg>
-<p class="tag">あなたの毎日に、そっと寄り添う。</p>
+<p class="tag">{% if page.lang == 'en' %}Quietly by your side, every day.{% else %}あなたの毎日に、そっと寄り添う。{% endif %}</p>
 </div>

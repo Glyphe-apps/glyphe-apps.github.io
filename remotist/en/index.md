@@ -9,6 +9,7 @@ japanese: "/remotist/"
 <section class="en" data-stage="1">
 <h1>Remotist</h1>
 <p>Use your Mac apps comfortably from your iPhone. Instead of squeezing your whole screen onto a phone, Remotist shows the Mac window you want, one at a time, fitted to your iPhone.</p>
+<div class="dl"><a class="btn" href="https://apps.apple.com/us/app/remotist/id6839102578?pt=129627174&ct=site-remotist&mt=8">View on the App Store</a><a class="btn alt" href="/remotist/download/Remotist-Host.dmg">Download Remotist Host (Mac, free)</a></div>
 <ul>
 <li>Type on a MacBook-layout keyboard (US/JIS) and trackpad, as if you were sitting at your Mac.</li>
 <li>On an unfolded iPhone Duo, the Mac window fills the top screen while the keyboard and trackpad spread across the bottom.</li>
@@ -21,10 +22,9 @@ japanese: "/remotist/"
 <p>Your data travels directly between your iPhone and your Mac, with no server in between and no account. Connections are encrypted with TLS 1.2. Your iPhone's microphone audio is never sent to the Mac: dictation is turned into text on the iPhone, and only the text is sent. No ads and no usage tracking. See the <a href="/remotist/privacy/#english">Privacy Policy</a>.</p>
 <h3>Getting started</h3>
 <p>1. Install Remotist Host (free) on your Mac: <a href="/remotist/download/Remotist-Host.dmg">download Remotist Host (.dmg)</a>.<br>2. On the Mac, allow Screen Recording and Accessibility for Remotist Host in System Settings &gt; Privacy &amp; Security.<br>3. In Remotist on your iPhone, scan the QR code shown on the Mac, check that both screens show the same number, then click Allow on the Mac.</p>
-<div class="links"><a class="btn" href="/remotist/download/Remotist-Host.dmg">Download Remotist Host (.dmg)</a></div>
 <h3>Pricing</h3>
 <p>Try every feature free for 7 days. You will never be charged automatically. After that, keep using Remotist with a one-time in-app purchase. No subscription. Remotist Host for Mac is free.</p>
 <h3>Requirements</h3>
 <p>iPhone: iOS 26 or later. Mac: macOS 15 or later (tested on Macs with Apple silicon). Connect your iPhone and Mac to the same Wi-Fi network.</p>
-<p><a href="https://apps.apple.com/us/app/remotist/id6839102578?pt=129627174&ct=site-remotist&mt=8">View on the App Store</a> · <a href="/remotist/support/#english">Support</a></p>
+<p><a class="link" href="/remotist/support/#english">Support</a></p>
 </section>

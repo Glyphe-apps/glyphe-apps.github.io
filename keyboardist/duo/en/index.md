@@ -22,4 +22,4 @@ Made by Glyphē. No ads, no tracking, no account.
 
 The built-in iOS keyboard also splits on iPhone Duo, but it can't mix input methods or size each side separately.
 
-[Download on the App Store](https://apps.apple.com/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8) · Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)
+<a class="btn" href="https://apps.apple.com/app/id6825295043?pt=129627174&ct=duo-keyboardist&mt=8">Download on the App Store</a> · Contact: [Glyphe.info@gmail.com](mailto:Glyphe.info@gmail.com)

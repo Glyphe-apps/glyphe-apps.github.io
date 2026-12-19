@@ -8,7 +8,7 @@ layout: default
   <p class="lead">{{ page.lead | replace: '|', '<br>' }}</p>
   <div class="dl">
     {% if page.store_ready %}<a class="btn" href="{{ page.store }}">App Store で見る</a>{% else %}<span class="btn soon">App Store: 近日公開</span>{% endif %}
-    {% if page.host_ready %}<a class="btn" href="{{ page.host_dmg }}">Remotist Host（Mac 用・無料）をダウンロード</a>{% else %}<span class="btn soon">Remotist Host（Mac 用・無料）: 準備中</span>{% endif %}
+    {% if page.host_ready %}<a class="btn alt" href="{{ page.host_dmg }}">Mac 用 Host（無料）をダウンロード</a>{% else %}<span class="btn soon">Remotist Host（Mac 用・無料）: 準備中</span>{% endif %}
   </div>
   <div class="tiles">
     <a href="{{ page.support }}">サポート</a>
@@ -33,15 +33,9 @@ layout: default
 
 <section class="panel get" id="host" data-stage="3">
   <h3>はじめかた</h3>
-  <p>1. Mac に <b>Remotist Host</b>（無料）をインストールします。<br>
+  <p>1. Mac に <a href="{{ page.host_dmg }}">Remotist Host（無料・.dmg）</a>をインストールします。<br>
   2. Mac の「システム設定」→「プライバシーとセキュリティ」で、Remotist Host に「画面収録」と「アクセシビリティ」を許可します。<br>
   3. iPhone の Remotist で、Mac に表示される QR コードを読み取ります。両方に同じ 6 桁の番号が出ているのを確かめて、Mac で「許可」をクリックします。</p>
-  <div class="links">
-    {% if page.host_ready %}<a class="btn" href="{{ page.host_dmg }}">Remotist Host をダウンロード（.dmg）</a>{% else %}<span class="btn soon">Remotist Host: 準備中</span>{% endif %}
-    {% if page.store_ready %}<a class="btn" href="{{ page.store }}">App Store で見る</a>{% else %}<span class="btn soon">App Store: 近日公開</span>{% endif %}
-    <a class="link" href="{{ page.support }}">サポート</a>
-    <a class="link" href="{{ page.privacy }}">プライバシーポリシー</a>
-  </div>
   <p class="cap" style="text-align:left;margin-top:16px">動作環境: iPhone は iOS 26 以降。Mac は macOS 15 以降（Apple シリコン搭載の Mac で動作を確認しています）。iPhone と Mac を同じ Wi-Fi につなぎます。</p>
 </section>
 
