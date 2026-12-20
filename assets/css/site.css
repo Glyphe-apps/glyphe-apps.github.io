@@ -362,3 +362,69 @@ body.home[data-stage] .sky i{opacity:0}
 .btn,.link,.tiles a{text-shadow:none}
 .doc li .btn{display:flex;width:fit-content;margin:10px 0 4px}
 .doc li .link{display:inline-flex;margin:0 0 6px}
+
+/* ===== アプリのページ: スクロールに連動する演出（案 C）。transform と opacity だけ動かす。
+   使えるブラウザは CSS の scroll-driven animations、使えないものは site.js が --pi/--po/--pt を渡す。
+   動きを減らす設定では、すべて止めて静かな見た目のまま ===== */
+.appx .chapter h2 .ln{display:block}
+@media (prefers-reduced-motion:no-preference){
+  .appx .chapter{--s0:1.5;overflow-x:clip}
+  .appx .chapter[data-stage="1"] .dev{transform-origin:50% 40%}
+  .appx .hero,body:has(.appx) header.site,.appx .chapter .text{position:relative;z-index:3}
+  .dev .scr::after{content:"";position:absolute;inset:0;background:#05080C;opacity:0;pointer-events:none}
+  .appx .chapter h2 .ln{will-change:transform,opacity}
+  @media (min-width:761px){
+    .appx .chapter{min-height:150vh;align-items:start;view-timeline:--ch block}
+    .appx .chapter .text{align-self:center}
+    .appx .chapter .pic{position:sticky;top:max(72px,calc(50vh - 380px));align-self:start}
+    .appx .chapter.textonly{min-height:0}
+  }
+  @media (max-width:760px){.appx .chapter{--s0:1.32}}
+
+  @supports (animation-timeline:view()){
+    @keyframes sc-grow{from{transform:scale(var(--s0))}to{transform:none}}
+    @keyframes sc-show{from{opacity:0}to{opacity:1}}
+    .appx .chapter[data-stage="1"] .dev .scale{animation:sc-show linear both;animation-timeline:--ch;animation-range:entry 70% entry 100%}
+    @keyframes sc-veil{from{opacity:.75}to{opacity:0}}
+    @keyframes sc-in{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+    @keyframes sc-gather{from{opacity:0;transform:scale(1.16) rotate(2.2deg)}to{opacity:1;transform:none}}
+    @keyframes sc-rise{from{opacity:.12;transform:translateY(.7em)}to{opacity:1;transform:none}}
+    @keyframes sc-glow{from{color:rgba(232,237,243,.28)}to{color:var(--ink)}}
+    @keyframes sc-fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes sc-out{from{opacity:1;transform:none}to{opacity:.12;transform:scale(.95)}}
+    @keyframes sc-near{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+    .appx .chapter .dev .scr img,.appx .chapter .dev .scr video{animation:sc-in linear both;animation-timeline:--ch;animation-range:entry 8% entry 60%}
+    .appx .chapter .dev .df{animation:sc-gather linear both;animation-timeline:--ch;animation-range:entry 0% entry 66%}
+    .appx .chapter[data-stage="1"] .dev{animation:sc-grow linear both;animation-timeline:--ch;animation-range:entry 0% entry 100%}
+    .appx .chapter[data-stage="1"] .dev .scr::after{animation:sc-veil linear both;animation-timeline:--ch;animation-range:entry 0% entry 100%}
+    .appx .chapter .text .num,.appx .chapter .text>p,.appx .chapter .text .app{animation:sc-fade linear both;animation-timeline:view();animation-range:entry 10% entry 90%}
+    .appx .chapter h2 .ln{animation:sc-rise cubic-bezier(.2,.7,.2,1) both,sc-glow linear both;animation-timeline:view(),view();
+      animation-range:entry calc(0% + var(--i,0)*12%) entry calc(70% + var(--i,0)*12%),entry calc(10% + var(--i,0)*12%) entry calc(100% + var(--i,0)*0%)}
+    .appx .chapter h2 .ln:nth-child(2){--i:1}.appx .chapter h2 .ln:nth-child(3){--i:2}.appx .chapter h2 .ln:nth-child(4){--i:3}
+    @media (min-width:761px){
+      @keyframes sc-grow-pc{from{transform:translateY(-92vh) scale(var(--s0))}to{transform:none}}
+      .appx .chapter[data-stage="1"] .dev{animation-name:sc-grow-pc}
+      .appx .chapter .pic{animation:sc-out linear both;animation-timeline:--ch;animation-range:exit 25% exit 95%}
+    }
+    @media (max-width:760px){
+      .appx .chapter .pic{animation:sc-near cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 55%}
+      .appx .chapter[data-stage="1"] .pic{animation:none}
+      .appx .chapter[data-stage="1"] .dev{animation-timeline:view()}
+      .appx .chapter .dev .scr img,.appx .chapter .dev .scr video,.appx .chapter .dev .df{animation-timeline:view()}
+      .appx .chapter[data-stage="1"] .dev .scr::after,.appx .chapter[data-stage="1"] .dev .scale{animation-timeline:view()}
+    }
+  }
+  /* 使えないブラウザ向け: site.js が .appx .chapter に --pi（入り 0→1）--po（出 0→1）--pt（文字 0→1）を渡す */
+  @supports not (animation-timeline:view()){
+    .sc-js .appx .chapter .dev .scr img,.sc-js .appx .chapter .dev .scr video{opacity:var(--pi,1);transform:scale(calc(1.06 - .06*var(--pi,1)))}
+    .sc-js .appx .chapter .dev .df{opacity:var(--pi,1);transform:scale(calc(1.16 - .16*var(--pi,1))) rotate(calc(2.2deg - 2.2deg*var(--pi,1)))}
+    .sc-js .appx .chapter[data-stage="1"] .dev{transform:scale(calc(1 + (var(--s0) - 1)*(1 - var(--pi,1))))}
+    .sc-js .appx .chapter[data-stage="1"] .dev .scr::after{opacity:calc(.75*(1 - var(--pi,1)))}
+    .sc-js .appx .chapter .text .num,.sc-js .appx .chapter .text>p,.sc-js .appx .chapter .text .app{opacity:var(--pt,1);transform:translateY(calc(14px*(1 - var(--pt,1))))}
+    .sc-js .appx .chapter h2 .ln{--k:clamp(0,calc(var(--pt,1)*1.4 - var(--i,0)*.2),1);opacity:calc(.12 + .88*var(--k));transform:translateY(calc(.7em*(1 - var(--k))))}
+    .sc-js .appx .chapter h2 .ln:nth-child(2){--i:1}.sc-js .appx .chapter h2 .ln:nth-child(3){--i:2}.sc-js .appx .chapter h2 .ln:nth-child(4){--i:3}
+    @media (min-width:761px){.sc-js .appx .chapter[data-stage="1"] .dev{transform:translateY(calc(-92vh*(1 - var(--pi,1)))) scale(calc(1 + (var(--s0) - 1)*(1 - var(--pi,1))))}}
+    @media (min-width:761px){.sc-js .appx .chapter .pic{opacity:calc(1 - .88*var(--po,0));transform:scale(calc(1 - .05*var(--po,0)))}}
+    @media (max-width:760px){.sc-js .appx .chapter:not([data-stage="1"]) .pic{opacity:var(--pi,1);transform:scale(calc(.92 + .08*var(--pi,1)))}}
+  }
+}

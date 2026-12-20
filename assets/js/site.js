@@ -63,3 +63,31 @@
     });
   });
 })();
+
+/* スクロール連動の演出（CSS の scroll-driven animations が使えないブラウザ用）。
+   画面の近くの章だけ、1 フレームに 1 回、進み具合を 3 つの値で渡す。動かすのは CSS 側の transform と opacity だけ */
+(function () {
+  if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: no-preference)').matches)) return;
+  if (window.CSS && CSS.supports && CSS.supports('animation-timeline: view()')) return;
+  var chs = [].slice.call(document.querySelectorAll('.appx .chapter'));
+  if (!chs.length) return;
+  document.documentElement.classList.add('sc-js');
+  var busy = false;
+  function c01(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function run() {
+    busy = false;
+    var vh = window.innerHeight;
+    chs.forEach(function (c) {
+      var r = c.getBoundingClientRect();
+      if (r.bottom < -vh * 0.5 || r.top > vh * 1.5) return;
+      c.style.setProperty('--pi', c01((vh - r.top) / (vh * 0.7)).toFixed(3));
+      c.style.setProperty('--po', c01((vh * 0.95 - r.bottom) / (vh * 0.7)).toFixed(3));
+      var t = c.querySelector('.text');
+      if (t) { var tr = t.getBoundingClientRect(); c.style.setProperty('--pt', c01((vh - tr.top) / (vh * 0.6)).toFixed(3)); }
+    });
+  }
+  function req() { if (!busy) { busy = true; requestAnimationFrame(run); } }
+  window.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('resize', req);
+  run();
+})();

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<div class="appx">
 <section class="hero" data-stage="0">
   <div class="eyebrow">{{ page.eyebrow }}</div>
   <h1>{{ page.headline | replace: '|', '<br>' | replace: '、', '、<wbr>' }}</h1>
@@ -16,7 +17,7 @@ layout: default
 <section class="chapter{% cycle '', ' rev' %}" data-stage="{% if forloop.first %}1{% else %}2{% endif %}">
   <div class="text">
     <div class="num">0{{ forloop.index }} — {{ page.appname | upcase }}</div>
-    <h2>{{ c.title | replace: '|', '<br>' | replace: '、', '、<wbr>' }}</h2>
+    <h2><span class=ln>{{ c.title | replace: '、', '、<wbr>' | replace: '|', '</span><span class=ln>' }}</span></h2>
     <p>{{ c.text }}</p>
     {% if forloop.first %}<div class="app"><b>{{ page.appname }}</b><a class="btn" href="{{ page.store }}">App Store で見る</a></div>{% endif %}
   </div>
@@ -44,3 +45,4 @@ layout: default
     <a class="link" href="{{ page.privacy }}">プライバシーポリシー</a>
   </div>
 </section>
+</div>
