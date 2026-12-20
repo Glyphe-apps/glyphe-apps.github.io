@@ -326,6 +326,8 @@ h1,h2,.big,.chapter h2,.hero h1,.doc h1,.doc h2{font-family:"Hiragino Mincho Pro
 
 /* ===== トップ: 黒地＋点のモチーフ。下まで黒地（桃色の光・背景の色の変化を止める。BOSS 12/19）。body.home はトップだけ。他のページには効かない ===== */
 /* 12/20 BOSS: トップも、アプリのページと同じ星空と、夜から朝への背景に戻す（12/19 の「下まで黒地」を改める）。ヒーローの黒地はそのまま */
+/* 12/20 BOSS: 紺色でなく黒地から始め、グラデーションで徐々に夜から朝の色へ（段ごとの切り替えでなく、ページ全体の縦のグラデーション。スクロールに合わせて少しずつ変わって見える） */
+body.home{background-color:#000;background-image:linear-gradient(to bottom,#000 0,#000 6%,#0C1423 26%,#101C34 50%,#1B2244 78%,#2A2C4F 100%);background-repeat:no-repeat;background-size:100% 100%}
 .hero-story .story .glow{display:none}
 /* ヒーロー（12/19 その 2）: 背景の仕掛けを 1 枚の background に統合。mask・clip-path・巨大な box-shadow・重ねの疑似要素に頼らない。
    文字（ロゴ・タグライン）は、JS・アニメーション・合成レイヤーがなくても、最初から見える側に置く */
