@@ -325,9 +325,7 @@ h1,h2,.big,.chapter h2,.hero h1,.doc h1,.doc h2{font-family:"Hiragino Mincho Pro
 @media (max-width:760px){.dl .btn{font-size:13px;padding:11px 18px}}
 
 /* ===== トップ: 黒地＋点のモチーフ。下まで黒地（桃色の光・背景の色の変化を止める。BOSS 12/19）。body.home はトップだけ。他のページには効かない ===== */
-body.home[data-stage]{--g:#000}
-body.home[data-stage] .sky .dawn{opacity:0}
-body.home[data-stage] .sky i{opacity:0}
+/* 12/20 BOSS: トップも、アプリのページと同じ星空と、夜から朝への背景に戻す（12/19 の「下まで黒地」を改める）。ヒーローの黒地はそのまま */
 .hero-story .story .glow{display:none}
 /* ヒーロー（12/19 その 2）: 背景の仕掛けを 1 枚の background に統合。mask・clip-path・巨大な box-shadow・重ねの疑似要素に頼らない。
    文字（ロゴ・タグライン）は、JS・アニメーション・合成レイヤーがなくても、最初から見える側に置く */
