@@ -432,3 +432,18 @@ body.home{background-color:#000;background-image:linear-gradient(to bottom,#000 
     @media (max-width:760px){.sc-js .appx .chapter:not([data-stage="1"]) .pic{opacity:var(--pi,1);transform:scale(calc(.92 + .08*var(--pi,1)))}}
   }
 }
+
+/* 12/20 BOSS: 星は瞬き、目盛りの橙の点は蛍のように明滅する。動きを減らす設定では、どちらも止める */
+@media (prefers-reduced-motion:no-preference){
+  .sky i{animation:twinkle var(--d,5.2s) ease-in-out var(--dl,0s) infinite}
+  .sky i:nth-of-type(2n){--d:3.8s}.sky i:nth-of-type(3n){--d:6.6s}.sky i:nth-of-type(5n){--d:4.4s}
+  .sky i:nth-of-type(2n+1){--dl:-1.3s}.sky i:nth-of-type(3n+1){--dl:-2.9s}.sky i:nth-of-type(4n){--dl:-4.1s}
+  @keyframes twinkle{0%,100%{filter:opacity(1);transform:scale(1)}42%{filter:opacity(.22);transform:scale(.7)}50%{filter:opacity(.3);transform:scale(.75)}62%{filter:opacity(1);transform:scale(1.15)}70%{transform:scale(1)}}
+  .dev.here .scale i.on{animation:firefly 3.6s ease-in-out 2.4s infinite}
+  @keyframes firefly{
+    0%,100%{filter:opacity(1);box-shadow:0 0 0 5px rgba(255,128,0,.18),0 0 12px 3px rgba(255,128,0,.5)}
+    18%{filter:opacity(1);box-shadow:0 0 0 7px rgba(255,128,0,.24),0 0 18px 6px rgba(255,128,0,.6)}
+    45%{filter:opacity(.18);box-shadow:0 0 0 2px rgba(255,128,0,.04),0 0 0 0 rgba(255,128,0,0)}
+    72%{filter:opacity(.18);box-shadow:0 0 0 2px rgba(255,128,0,.04),0 0 0 0 rgba(255,128,0,0)}
+  }
+}

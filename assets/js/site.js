@@ -25,6 +25,11 @@
   /* 「今ここ」: 章に入って点線の枠が集まり終わったら、枠が橙に灯って消え、目盛りの 1 点に橙が残る。
      点は章をまたいで飛ばない。決まった時間で動き、スクロール量には連動しない */
   var devs = [].slice.call(document.querySelectorAll('.dev[data-hop]'));
+  /* 目盛りの数を、そのページの章（トップはアプリ）の数に揃える（12/20 BOSS: 7 つあるのに 6 つだった） */
+  devs.forEach(function (d) {
+    var sc = d.querySelector('.scale');
+    if (sc && sc.children.length !== devs.length) sc.innerHTML = new Array(devs.length + 1).join('<i></i>');
+  });
   if (!has || !devs.length) return;
   devs.forEach(function (d) {
     var ticks = d.querySelectorAll('.scale i');
