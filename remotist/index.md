@@ -5,7 +5,7 @@ appname: Remotist
 icon: "/remotist/img/icon.png"
 eyebrow: REMOTE CONTROL FOR iPHONE
 headline: "Mac のウインドウを、|iPhone の画面に<wbr>合わせて。"
-lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。"
+lead: "Mac のアプリを、iPhone で快適に操作できます。|使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドつき。|1 つのアプリで、離れた Mac の遠隔操作（リモートデスクトップモード）も、近くの Mac のサブディスプレイ（サブディスプレイモード）も。"
 store_ready: true
 store: "https://apps.apple.com/jp/app/remotist/id6839102578?pt=129627174&ct=site-remotist&mt=8"
 host_ready: true
@@ -18,6 +18,17 @@ chapters:
     text: "Mac の画面をまるごと小さく映すのではなく、使いたいウインドウを 1 枚ずつ、iPhone の縦長の画面に合わせて映します。画面全体の表示にも切り替えられ、2 本指で拡大もできます。"
     img: "/remotist/img/window-ja.png"
     cap: "メモのウインドウを、iPhone の画面に合わせて表示（アプリの画面・見本の Mac）"
+  - title: "近くの Mac では、|iPhone が 2 枚目の画面に。"
+    text: "1.1 で「サブディスプレイモード」が加わりました。近くの Mac の 2 つ目の画面として iPhone を使い、Mac のウインドウを iPhone へ移して、横に置いて広く使えます。離れた Mac はこれまでどおり、リモートデスクトップモードで操作。Mac ごとにどちらで使うかを選べ、複数の Mac は一覧から切り替えられます。同じ Wi-Fi、またはテザリングでつなぎます（カフェなどの共有の Wi-Fi では、テザリングか VPN がおすすめです）。Mac には最新の Remotist Host が必要です。"
+    img: "/remotist/img/subdisplay-ja.png"
+    alt: "iPhone をサブディスプレイにして、Finder のウインドウを表示"
+    cap: "サブディスプレイモード（アプリの画面・見本の Mac）"
+  - title: "横向きでも、|サブディスプレイ。"
+    text: "iPhone を横向きにしても使えます。向きに合わせて画面の大きさが変わり、いちばん手前のウインドウも新しい大きさに自動で合います。"
+    img: "/remotist/img/subdisplay-land-ja.png"
+    wide: true
+    alt: "横向きの iPhone をサブディスプレイにして、Finder のウインドウを表示"
+    cap: "横向きのサブディスプレイモード（アプリの画面・見本の Mac）"
   - title: "MacBook と同じ配列で、|打つ・さわる。"
     text: "MacBook と同じ配列のキーボード（JIS・US）と、トラックパッドで、Mac の前にいるように操作できます。ファンクションキー・Command・Option・Control・矢印キーも使えます。Esc・Tab・Command などの補助キーの列は、修飾キーを 1 回押すと次のキーだけに、2 回押すと固定されます。iPhone のキーボードなら日本語もそのまま入力でき、音声入力にも対応します。"
     img: "/remotist/img/keyboard-ja.png"

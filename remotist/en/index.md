@@ -16,6 +16,8 @@ japanese: "/remotist/"
 <li>Swipe the bar at the bottom to switch windows. Open Dock apps and run menu bar items from your iPhone.</li>
 <li>Send photos and files to your Mac, share copied text and images, and play your Mac's sound on your iPhone.</li>
 </ul>
+<h3>Two ways in one app</h3>
+<p>Control a faraway Mac in Remote Desktop mode, or use your iPhone as a second screen for a nearby Mac in Second Display mode (new in 1.1). Choose a mode for each Mac and switch from the Mac list. Second Display mode also works in landscape, and connects over the same Wi-Fi or by tethering (on shared Wi-Fi such as in cafes, tethering or a VPN is recommended). It needs the latest Remotist Host on your Mac.</p>
 <h3>Away from home</h3>
 <p>To connect from outside your home, set up a VPN such as Tailscale on both your iPhone and your Mac. On cellular, Remotist automatically switches to a data-saving mode.</p>
 <h3>Security and privacy</h3>
