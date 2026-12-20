@@ -79,7 +79,7 @@ title: Glyphē apps
 <p>Mac のアプリを、iPhone で快適に操作できます。使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドも使えます。7 日間の無料体験のあと、買い切りで使い続けられます。</p>
 <div class="app"><b>Remotist</b><a class="btn" href="https://apps.apple.com/jp/app/remotist/id6839102578?pt=129627174&ct=sitetop-remotist&mt=8">App Store で見る</a><a class="link" href="/remotist/">くわしく</a></div>
 </div>
-<div class="pic"><div class="dev phone" data-hop="7"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="38"/></svg><div class="scr"><img src="/remotist/img/icon.png" alt="Remotist のアイコン"></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">Mac 用の Remotist Host（無料）と一緒に使います</div></div>
+<div class="pic"><div class="dev phone" data-hop="7"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="38"/></svg><div class="scr"><video src="/remotist/img/loop.mp4" poster="/remotist/img/loop.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Remotist で Mac の画面全体を映してポインタを動かし、ウインドウだけに切り替えて iPhone の画面に合わせる様子"></video></div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="cap">Mac 用の Remotist Host（無料）と一緒に使います</div></div>
 </section>
 
 <section class="panel band" data-stage="4">
