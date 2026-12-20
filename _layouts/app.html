@@ -22,7 +22,7 @@ layout: default
     {% if forloop.first %}<div class="app"><b>{{ page.appname }}</b><a class="btn" href="{{ page.store }}">App Store で見る</a></div>{% endif %}
   </div>
   <div class="pic">
-    <div class="dev{% unless c.wide %} phone{% endunless %}{% unless c.img %} empty{% endunless %}" data-hop="{{ forloop.index }}"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="38"/></svg><div class="scr">{% if c.img %}<img src="{{ c.img }}" alt="{{ c.alt | default: c.title | remove: '<wbr>' | replace: '|', '' }}">{% else %}{{ page.appname | upcase }}{% endif %}</div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+    <div class="dev{% unless c.wide %} phone{% endunless %}{% unless c.img %} empty{% endunless %}" data-hop="{{ forloop.index }}"><svg class="df" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" rx="38"/><defs><mask id="m{{ forloop.index }}" maskUnits="userSpaceOnUse" x="-20" y="-20" width="2000" height="3000"><rect class="ml" x="0" y="0" width="100%" height="100%" rx="38" pathLength="1000"/></mask></defs><g class="lit" mask="url(#m{{ forloop.index }})"><rect class="litr" x="0" y="0" width="100%" height="100%" rx="38"/></g></svg><div class="scr">{% if c.img %}<img src="{{ c.img }}" alt="{{ c.alt | default: c.title | remove: '<wbr>' | replace: '|', '' }}">{% else %}{{ page.appname | upcase }}{% endif %}</div><i class="spk"></i><span class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     {% if c.cap %}<div class="cap">{{ c.cap | replace: '（', '<wbr>（' | replace: '、', '、<wbr>' }}</div>{% endif %}
   </div>
 </section>

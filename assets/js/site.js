@@ -22,29 +22,15 @@
     secs.forEach(function (s) { io.observe(s); });
   }
 
-  /* 「今ここ」: 章に入ったら、その端末の目盛りの上を、橙の点が上から章の位置へ滑って止まる。
+  /* 「今ここ」: 章に入って点線の枠が集まり終わったら、枠が橙に灯って消え、目盛りの 1 点に橙が残る。
      点は章をまたいで飛ばない。決まった時間で動き、スクロール量には連動しない */
   var devs = [].slice.call(document.querySelectorAll('.dev[data-hop]'));
   if (!has || !devs.length) return;
   devs.forEach(function (d) {
-    var sc = d.querySelector('.scale');
     var ticks = d.querySelectorAll('.scale i');
-    if (!sc || !ticks.length) return;
     var n = parseInt(d.getAttribute('data-hop'), 10) || 1;
-    ticks[Math.min(n, ticks.length) - 1].className = 'on';
-    var pin = document.createElement('b');
-    pin.className = 'pin';
-    sc.appendChild(pin);
+    if (ticks.length) ticks[Math.min(n, ticks.length) - 1].className = 'on';
   });
-  function setY() {
-    devs.forEach(function (d) {
-      var t = d.querySelector('.scale .on');
-      if (t) d.style.setProperty('--y', (t.offsetTop + t.offsetHeight / 2) + 'px');
-    });
-  }
-  setY();
-  window.addEventListener('resize', setY);
-  window.addEventListener('load', setY);
   var io2 = new IntersectionObserver(function (es) {
     es.forEach(function (e) { e.target.classList.toggle('here', e.isIntersecting && !rm); });
   }, { rootMargin: '-42% 0px -42% 0px' });
