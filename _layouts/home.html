@@ -4,7 +4,8 @@ layout: default
 <section class="hero-story" data-stage="0">
 <h1 class="sr">{% if page.lang == 'en' %}Glyphē — Quietly by your side, every day.{% else %}Glyphē — あなたの毎日に、そっと寄り添う。{% endif %}</h1>
 {% include story.html %}
-<span class="cue" aria-hidden="true"><i></i><b></b></span>
+<a class="cue" href="#start" aria-label="{% if page.lang == 'en' %}Scroll down{% else %}下へ{% endif %}"><i></i><i></i><i></i><i></i></a>
 </section>
 
+<div id="start"></div>
 {{ content }}

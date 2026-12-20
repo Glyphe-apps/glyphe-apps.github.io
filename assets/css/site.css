@@ -55,9 +55,11 @@ nav.site a:hover{color:var(--ink)}
 .story .kl{animation:type .25s ease both;animation-delay:calc(5.2s + var(--i) * .33s - var(--t,0s))}
 .story .ltr{animation:copy .5s ease-out both,settle 1.3s ease-in-out forwards;animation-delay:calc(7.3s + var(--i) * .2s - var(--t,0s)),calc(8.7s - var(--t,0s))}
 .story .tag{animation:fade 1.2s ease both;animation-delay:calc(9.4s - var(--t,0s))}
-.cue{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:34px;animation:fade 1.2s ease both;animation-delay:9.8s}
-.cue i{display:block;width:4px;height:30px;border-radius:2px;background:var(--dot)}
-.cue b{display:block;width:4px;height:4px;border-radius:50%;background:var(--dot)}
+.cue{display:flex;flex-direction:column;align-items:center;gap:9px;margin-top:34px;animation:fade 1.2s ease both;animation-delay:9.8s}
+.cue i{display:block;width:5px;height:5px;border-radius:50%;background:var(--dot);opacity:.28;animation:cuedot 2.8s ease-in-out infinite;animation-delay:calc(10.2s + var(--n,0) * .28s)}
+.cue i:nth-child(2){--n:1}.cue i:nth-child(3){--n:2}.cue i:nth-child(4){--n:3}
+.cue{text-decoration:none;padding:8px 14px}
+@keyframes cuedot{0%,45%,100%{opacity:.28}18%{opacity:1}}
 @keyframes gather{0%,82%{opacity:1;transform:none}100%{opacity:0;transform:translate(0,62px) scale(.12)}}
 @keyframes keyrow{0%,44%{opacity:0;transform:none}49%,82%{opacity:1;transform:none}100%{opacity:0;transform:scale(.3)}}
 @keyframes sweep{0%,66%{opacity:0;transform:none}69%{opacity:1;transform:none}79%{opacity:1;transform:translateX(470px)}82%,100%{opacity:0;transform:translateX(470px)}}
@@ -104,13 +106,12 @@ h1,.big{font-size:56px;line-height:1.35;margin:0;font-weight:700;letter-spacing:
 .dev .spk{position:absolute;left:50%;top:-2px;width:34px;height:4px;margin-left:-17px;border-radius:2px;background:var(--ink)}
 .dev .scale{position:absolute;left:-30px;top:14%;bottom:14%;display:flex;flex-direction:column;justify-content:space-between}
 .dev .scale i{display:block;width:14px;height:4px;border-radius:2px;background:var(--dot)}
-.dev.here .scale .on{opacity:0}
-/* 章のつなぎの「今」の点 */
-#hop{position:absolute;left:0;top:0;width:0;height:0;z-index:6;pointer-events:none;opacity:0;transition:transform .9s cubic-bezier(.55,0,.2,1),opacity .5s ease}
-#hop.show{opacity:1}
-#hop i{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--now);box-shadow:0 0 0 6px rgba(255,128,0,.18)}
-#hop.fly i{animation:bulge .9s ease-in-out}
-@keyframes bulge{50%{transform:translateX(-46px)}}
+/* 今ここ（A）: 章に入ると、目盛りの上を、橙の点が上から滑って止まる */
+.dev .scale .pin{position:absolute;left:1px;top:0;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--now);box-shadow:0 0 0 6px rgba(255,128,0,.18);opacity:0;transform:translateY(calc(var(--y,0px) - 90px));pointer-events:none;transition:transform .9s cubic-bezier(.22,.8,.25,1),opacity .35s ease}
+.dev.here .scale .pin{opacity:1;transform:translateY(var(--y,0px))}
+.dev:not(.here) .scale .pin{transition:none}
+.dev .scale i.on{transition:opacity .2s}
+.dev.here .scale i.on{opacity:0}
 /* 帯・約束・入手 */
 .band{margin:30px 80px 0;padding:36px 50px;display:flex;justify-content:space-between;align-items:center;gap:30px}
 .band h3{font-size:22px;margin:0 0 8px}
@@ -171,9 +172,11 @@ section[data-stage="4"]{--muted:#BAC4D1}
   .doc h1{font-size:28px}
 }
 @media (prefers-reduced-motion:reduce){
-  body,.sky i,.sky .dawn,#hop{transition:none!important}
-  html:not(.sb-mode) .story *,.cue{animation:none!important}
-  #hop.fly i{animation:none!important}
+  body,.sky i,.sky .dawn{transition:none!important}
+  html:not(.sb-mode) .story *,.cue,.cue i{animation:none!important}
+  .cue i{opacity:.6}
+  .dev .scale i.on{background:var(--now)}
+  .dev .scale .pin,.dev .df .lit{display:none}
 }
 /* Remotist: 準備中の表示（公開時は a.btn に差し替え） */
 .btn.soon{background:none;color:var(--muted)!important;border:1px dashed var(--line);cursor:default;box-shadow:none}

@@ -22,43 +22,33 @@
     secs.forEach(function (s) { io.observe(s); });
   }
 
-  /* 橙の点が、章から章へ。境目を越えたら、決まった時間で移る（スクロール量には連動しない） */
-  var hop = document.getElementById('hop');
+  /* 「今ここ」: 章に入ったら、その端末の目盛りの上を、橙の点が上から章の位置へ滑って止まる。
+     点は章をまたいで飛ばない。決まった時間で動き、スクロール量には連動しない */
   var devs = [].slice.call(document.querySelectorAll('.dev[data-hop]'));
-  if (!hop || !has || !devs.length) return;
+  if (!has || !devs.length) return;
   devs.forEach(function (d) {
+    var sc = d.querySelector('.scale');
     var ticks = d.querySelectorAll('.scale i');
+    if (!sc || !ticks.length) return;
     var n = parseInt(d.getAttribute('data-hop'), 10) || 1;
-    if (ticks.length) ticks[Math.min(n, ticks.length) - 1].className = 'on';
+    ticks[Math.min(n, ticks.length) - 1].className = 'on';
+    var pin = document.createElement('b');
+    pin.className = 'pin';
+    sc.appendChild(pin);
   });
-  var cur = null;
-  function place(d, instant) {
-    var a = d.querySelector('.scale .on');
-    if (!a) return;
-    var r = a.getBoundingClientRect();
-    var x = r.left + window.pageXOffset + r.width / 2;
-    var y = r.top + window.pageYOffset + r.height / 2;
-    if (instant || rm) hop.style.transition = 'none';
-    hop.style.transform = 'translate(' + x + 'px,' + y + 'px)';
-    if (instant || rm) { void hop.offsetWidth; hop.style.transition = ''; }
-    else { hop.classList.remove('fly'); void hop.offsetWidth; hop.classList.add('fly'); }
-    hop.classList.add('show');
-    if (cur) cur.classList.remove('here');
-    d.classList.add('here');
-    cur = d;
-  }
-  var seen = false;
-  var io2 = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      if (e.isIntersecting && e.target !== cur) { place(e.target, !seen); seen = true; }
+  function setY() {
+    devs.forEach(function (d) {
+      var t = d.querySelector('.scale .on');
+      if (t) d.style.setProperty('--y', (t.offsetTop + t.offsetHeight / 2) + 'px');
     });
+  }
+  setY();
+  window.addEventListener('resize', setY);
+  window.addEventListener('load', setY);
+  var io2 = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { e.target.classList.toggle('here', e.isIntersecting && !rm); });
   }, { rootMargin: '-42% 0px -42% 0px' });
   devs.forEach(function (d) { io2.observe(d); });
-  var t;
-  function again() { clearTimeout(t); t = setTimeout(function () { if (cur) place(cur, true); }, 150); }
-  window.addEventListener('resize', again);
-  window.addEventListener('load', again);
-  [].forEach.call(document.images, function (im) { if (!im.complete) im.addEventListener('load', again); });
 })();
 
 /* 表: スマホでは 1 行ずつのカードにするため、各セルに見出しの名前を付ける（.comm は CSS 側で対応済み） */
