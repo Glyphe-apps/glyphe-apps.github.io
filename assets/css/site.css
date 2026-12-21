@@ -449,9 +449,9 @@ body.home{background-color:#000;background-image:linear-gradient(to bottom,#000 
 }
 /* トップのアプリ一覧: 名前＋1 行の説明（2026-12-21） */
 .tiles.apptiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px}
-.tiles.apptiles a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;min-height:64px;padding:12px 16px;border-radius:16px}
+.tiles.apptiles a{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:3px;min-height:64px;padding:12px 16px;border-radius:16px}
 .tiles.apptiles b{font-size:15px;font-weight:600}
-.tiles.apptiles span{font-size:12px;line-height:1.45;color:var(--muted);border:0;background:none;padding:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;min-height:0;display:block}
+.tiles.apptiles span{font-size:12px;line-height:1.45;text-wrap:balance;color:var(--muted);border:0;background:none;padding:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;min-height:0;display:block}
 @media (min-width:761px){.tiles.apptiles{grid-template-columns:repeat(4,minmax(0,1fr));max-width:880px}}
 /* メニューの言葉が長くなったので、スマホでは字と間隔を少し詰めて 2 段に収める */
 @media (max-width:760px){nav.site{column-gap:16px}nav.site a{font-size:13px}}
