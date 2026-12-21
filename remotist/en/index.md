@@ -25,7 +25,7 @@ japanese: "/remotist/"
 <h3>Getting started</h3>
 <p>1. Install Remotist Host (free) on your Mac: <a href="/remotist/download/Remotist-Host.dmg">download Remotist Host (.dmg)</a>.<br>2. On the Mac, allow Screen Recording and Accessibility for Remotist Host in System Settings &gt; Privacy &amp; Security.<br>3. In Remotist on your iPhone, scan the QR code shown on the Mac, check that both screens show the same number, then click Allow on the Mac.</p>
 <h3>Pricing</h3>
-<p>Try every feature free for 7 days. You will never be charged automatically. After that, keep using Remotist with a one-time in-app purchase. No subscription. Remotist Host for Mac is free.</p>
+<p>Try every feature free for 7 days, starting the day you begin the trial. You will never be charged automatically. After that, keep using Remotist with a one-time in-app purchase ($12.99). If you have already purchased, Second Display mode in 1.1 is included at no extra cost. No subscription. Remotist Host for Mac is free.</p>
 <h3>Requirements</h3>
 <p>iPhone: iOS 26 or later. Mac: macOS 15 or later (tested on Macs with Apple silicon). Connect your iPhone and Mac to the same Wi-Fi network.</p>
 <p><a class="link" href="/remotist/support/#english">Support</a></p>
