@@ -9,8 +9,8 @@ japanese: "/"
 <section class="intro" data-stage="0">
 <div class="eyebrow">APPS FOR iPHONE</div>
 <h2 class="big tagline">Turning small “wish I had that” moments <span class="nb">into iPhone apps.</span></h2>
-<p class="lead">Small apps for time, schedules and text.<br>No ads. No accounts.</p>
-<div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a><a href="#remotist">Remotist</a></div>
+<p class="lead">We make apps that solve small everyday annoyances — like Remotist, which lets you control your Mac from your iPhone, and Keyboardist, a keyboard built around moving the cursor.<br>No ads, no accounts. Paid apps are one-time purchases — no subscriptions.</p>
+<div class="tiles apptiles"><a href="#keyboardist"><b>Keyboardist</b><span>A keyboard built around the cursor</span></a><a href="#time-is-dots"><b>Time is Dots</b><span>Time passing, as dots</span></a><a href="#ticklines"><b>Ticklines</b><span>Events and free time on a ruler</span></a><a href="#karioki"><b>Karioki</b><span>Hold photos, with a deadline</span></a><a href="#yoi-to-ake"><b>Yoi to Ake</b><span>Days since you last did it</span></a><a href="#mojicopi"><b>Mojicopi</b><span>Copy and translate on-screen text</span></a><a href="#remotist"><b>Remotist</b><span>Control your Mac from iPhone</span></a></div>
 </section>
 
 <span id="apps"></span>

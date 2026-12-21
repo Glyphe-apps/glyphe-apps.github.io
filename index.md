@@ -6,8 +6,8 @@ title: Glyphē apps
 <section class="intro" data-stage="0">
 <div class="eyebrow">APPS FOR iPHONE</div>
 <h2 class="big tagline">日常の小さな<br><span class="nb"><span class="op">「</span>あったら良いな<span class="cl">」</span>を、</span><br>iPhone アプリに。</h2>
-<p class="lead">時間・予定・文字のための、小さなアプリ。<br>広告も、アカウントもなしで。</p>
-<div class="tiles"><a href="#keyboardist">Keyboardist</a><a href="#time-is-dots">Time is Dots</a><a href="#ticklines">Ticklines</a><a href="#karioki">Karioki</a><a href="#yoi-to-ake">Yoi to Ake</a><a href="#mojicopi">Mojicopi</a><a href="#remotist">Remotist</a></div>
+<p class="lead">Mac を iPhone で操作する Remotist、カーソル操作を大切にしたキーボード Keyboardist など、日常の小さな不便を解くアプリを作っています。<br>広告なし、アカウント不要。有料のものも買い切りで、サブスクはありません。</p>
+<div class="tiles apptiles"><a href="#keyboardist"><b>Keyboardist</b><span>カーソル操作を大切にしたキーボード</span></a><a href="#time-is-dots"><b>Time is Dots</b><span>時間の経過をドットで</span></a><a href="#ticklines"><b>Ticklines</b><span>予定と空き時間を目盛りで</span></a><a href="#karioki"><b>Karioki</b><span>写真を期限つきで仮置き</span></a><a href="#yoi-to-ake"><b>Yoi to Ake</b><span>前回から何日かを記録</span></a><a href="#mojicopi"><b>Mojicopi</b><span>画面の文字をコピー・翻訳</span></a><a href="#remotist"><b>Remotist</b><span>Mac を iPhone で操作</span></a></div>
 </section>
 
 <span id="apps"></span>
