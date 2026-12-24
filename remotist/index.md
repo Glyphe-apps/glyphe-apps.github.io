@@ -19,7 +19,7 @@ chapters:
     img: "/remotist/img/window-ja.png"
     cap: "メモのウインドウを、iPhone の画面に合わせて表示（アプリの画面・見本の Mac）"
   - title: "近くの Mac では、|iPhone が 2 枚目の画面に。"
-    text: "1.1 で「サブディスプレイモード」が加わりました。近くの Mac の 2 つ目の画面として iPhone を使い、Mac のウインドウを iPhone へ移して、横に置いて広く使えます。離れた Mac はこれまでどおり、リモートデスクトップモードで操作。Mac ごとにどちらで使うかを選べ、複数の Mac は一覧から切り替えられます。同じ Wi-Fi、またはテザリングでつなぎます（カフェなどの共有の Wi-Fi では、テザリングか VPN がおすすめです）。Mac には最新の Remotist Host が必要です。"
+    text: "1.1 で「サブディスプレイモード」が加わりました。近くの Mac の 2 つ目の画面として iPhone を使い、Mac のウインドウを iPhone へ移して、横に置いて広く使えます。離れた Mac はこれまでどおり、リモートデスクトップモードで操作。Mac ごとにどちらで使うかを選べ、複数の Mac は一覧から切り替えられます。同じ Wi-Fi、またはテザリングでつなぎます（カフェなどの共有の Wi-Fi では、テザリングか VPN がおすすめです）。Mac には最新の Remotist Host が必要です。くわしい使い方は「<a href='/remotist/second-display/'>iPhone を Mac のサブディスプレイにする方法</a>」へ。"
     img: "/remotist/img/subdisplay-ja.png"
     alt: "iPhone をサブディスプレイにして、Finder のウインドウを表示"
     cap: "サブディスプレイモード（アプリの画面・見本の Mac）"

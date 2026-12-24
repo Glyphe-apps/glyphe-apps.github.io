@@ -1,0 +1,77 @@
+---
+lang: ja
+english: "/remotist/en/second-display/"
+---
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone を Mac のサブディスプレイにする方法 | Remotist</title>
+<meta name="description" content="iPhone を MacBook の横に置いて、2 枚目の画面（サブモニター）として使う方法。用意するもの、つなぎ方、横向きでの使い方と、離れた Mac の遠隔操作まで。">
+<meta name="theme-color" content="#0B0F14">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+<link rel="canonical" href="https://glyphe-apps.github.io/remotist/second-display/">
+<link rel="alternate" hreflang="ja" href="https://glyphe-apps.github.io/remotist/second-display/">
+<link rel="alternate" hreflang="en" href="https://glyphe-apps.github.io/remotist/en/second-display/">
+<style>
+.article h1{word-break:auto-phrase;text-wrap:balance}
+.article h2{margin:52px 0 12px}
+.article ol,.article ul{padding-left:1.4em}
+.article a:not(.btn){color:var(--ink)}
+.article figure{margin:30px auto}
+.article figure img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line)}
+.article figure.tall{max-width:300px}
+.article figcaption{font-size:13px;color:#CBD4DF;text-align:center;margin-top:12px}
+.article .small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body data-stage="0">
+{% include sky.html %}
+
+<div class="wrap">
+{% include header.html %}
+
+<section class="en article" data-stage="1">
+<h1>iPhone を Mac のサブディスプレイにする方法。離れたら、そのまま遠隔操作も</h1>
+<p>MacBook の画面が狭いとき、iPhone を横に置いて 2 枚目の画面にできたら便利です。Remotist は、近くの Mac ではサブディスプレイ（サブモニター）として、離れた Mac では遠隔操作（リモートデスクトップ）として使える iPhone アプリです。使い方は Mac ごとに選べます。</p>
+<figure class="tall"><img src="/remotist/img/subdisplay-ja.png" alt="iPhone を Mac のサブディスプレイにして、Finder のウインドウを表示した画面" width="1183" height="2268"><figcaption>サブディスプレイモード（アプリの画面・見本の Mac）</figcaption></figure>
+<h2>用意するもの</h2>
+<ul>
+<li>iPhone（iOS 26 以降）</li>
+<li>Mac（macOS 15 以降。Apple シリコン搭載の Mac で動作を確認しています）</li>
+<li>iPhone アプリ「Remotist」と、Mac 用の無料アプリ「Remotist Host」</li>
+<li>同じ Wi-Fi、またはテザリング</li>
+</ul>
+<p>カフェなどの共有の Wi-Fi では、機器どうしの直接の接続が遮られることがあります。その場合は、テザリングか VPN がおすすめです。</p>
+<h2>はじめかた</h2>
+<ol>
+<li>Mac に <a href="/remotist/#host">Remotist Host（無料）</a>を入れます。</li>
+<li>Mac の「システム設定」→「プライバシーとセキュリティ」で、Remotist Host に「画面収録」と「アクセシビリティ」を許可します。</li>
+<li>iPhone の Remotist で、Mac に表示される QR コードを読み取ります。「接続方法を選択してください」の画面が出たら、「サブディスプレイモード」を選びます。</li>
+<li>接続すると、両方に 6 桁の番号が出ます。同じ番号なのを確かめて、Mac で「許可」をクリックします。</li>
+</ol>
+<h2>サブディスプレイとして使う</h2>
+<p>Mac のウインドウを画面の端へ動かすと、iPhone の画面に移ります。資料やチャットを iPhone に出しておけば、MacBook の画面を広く使えます。</p>
+<p>iPhone を横向きにしても使え、向きに合わせて画面の大きさが変わります。いちばん手前のウインドウも、新しい大きさに自動で合います。</p>
+<figure><img src="/remotist/img/subdisplay-land-ja.png" alt="横向きの iPhone を Mac のサブディスプレイにして、Finder のウインドウを表示した画面" width="1949" height="980"><figcaption>横向きのサブディスプレイ（アプリの画面・見本の Mac）</figcaption></figure>
+<p>iPhone を Mac の右と左のどちらに置くかは、Mac の Remotist Host のメニューで選べます。</p>
+<p>iPhone に移したウインドウは、画面を触って操作できます。タップでクリック、1 本指でなぞるとスクロールです。</p>
+<h2>離れた Mac は、遠隔操作で</h2>
+<p>リモートデスクトップモードでは、Mac の画面をまるごと小さく映すのではなく、使いたいウインドウを 1 枚ずつ、iPhone の画面に合わせて表示します。MacBook と同じ配列のキーボードと、トラックパッドで操作できます。</p>
+<figure class="tall"><img src="/remotist/img/window-ja.png" alt="リモートデスクトップモードで、Mac のメモのウインドウを iPhone の画面に合わせて表示した画面" width="682" height="1482"><figcaption>リモートデスクトップモード（アプリの画面・見本の Mac）</figcaption></figure>
+<p>家の外から接続するには、Tailscale などの VPN を、iPhone と Mac の両方に用意してください。</p>
+<h2>データの扱い</h2>
+<p>データは iPhone と Mac のあいだで直接やり取りします。間に入るサーバーはなく、アカウントも不要です。広告や、利用状況を集める仕組みもありません。</p>
+<h2>料金</h2>
+<p>体験を始めた日から 7 日間、すべての機能を無料で試せます。自動で課金されることはありません。そのあとは、アプリ内の買い切り（1 回の購入、¥2,000）で使い続けられます。Mac 用の Remotist Host は無料です。</p>
+<div class="dl"><a class="btn" href="https://apps.apple.com/jp/app/remotist/id6839102578?pt=129627174&amp;ct=article-remotist-ja&amp;mt=8">App Store で見る</a><a class="btn alt" href="/remotist/">Remotist のページへ</a></div>
+<p class="small">価格は 2026 年 12 月時点です。</p>
+</section>
+
+{% include footer.html %}
+
+</div>
+<script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

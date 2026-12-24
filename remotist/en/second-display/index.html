@@ -1,0 +1,77 @@
+---
+lang: en
+japanese: "/remotist/second-display/"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use your iPhone as a second display for your Mac | Remotist</title>
+<meta name="description" content="Put your iPhone beside your MacBook and use it as a second screen. What you need, how to connect, landscape use, and controlling a Mac that is somewhere else.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+<link rel="canonical" href="https://glyphe-apps.github.io/remotist/en/second-display/">
+<link rel="alternate" hreflang="ja" href="https://glyphe-apps.github.io/remotist/second-display/">
+<link rel="alternate" hreflang="en" href="https://glyphe-apps.github.io/remotist/en/second-display/">
+<style>
+.article h1{word-break:auto-phrase;text-wrap:balance}
+.article h2{margin:52px 0 12px}
+.article ol,.article ul{padding-left:1.4em}
+.article a:not(.btn){color:var(--ink)}
+.article figure{margin:30px auto}
+.article figure img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line)}
+.article figure.tall{max-width:300px}
+.article figcaption{font-size:13px;color:#CBD4DF;text-align:center;margin-top:12px}
+.article .small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body data-stage="0">
+{% include sky.html %}
+
+<div class="wrap">
+{% include header.html %}
+
+<section class="en article" data-stage="1">
+<h1>How to use your iPhone as a second display for your Mac, and control it remotely when you're away</h1>
+<p>When your MacBook screen feels cramped, your iPhone can be a second display right beside it. Remotist is an iPhone app that works as a second screen for a nearby Mac, and as a remote desktop for a Mac that is somewhere else. You choose the mode for each Mac.</p>
+<figure class="tall"><img src="/remotist/img/subdisplay-en.png" alt="An iPhone used as a second display for a Mac, showing a Finder window" width="1194" height="2236"><figcaption>Second Display mode (app screen with a sample Mac)</figcaption></figure>
+<h2>What you need</h2>
+<ul>
+<li>An iPhone with iOS 26 or later</li>
+<li>A Mac with macOS 15 or later (tested on Apple silicon Macs)</li>
+<li>Remotist on your iPhone, and Remotist Host, a free app, on your Mac</li>
+<li>The same Wi-Fi network, or tethering</li>
+</ul>
+<p>Shared Wi-Fi, such as in cafes, often blocks direct connections between devices. In that case, use tethering or a VPN.</p>
+<h2>Setting it up</h2>
+<ol>
+<li>Install <a href="/remotist/en/">Remotist Host (free)</a> on your Mac.</li>
+<li>In System Settings &gt; Privacy &amp; Security, allow Screen Recording and Accessibility for Remotist Host.</li>
+<li>In Remotist on your iPhone, scan the QR code shown on the Mac. On the "Choose a connection mode" screen, choose Second Display mode.</li>
+<li>When you connect, both devices show a 6-digit code. Check that they match, then click Allow on the Mac.</li>
+</ol>
+<h2>Using it as a second display</h2>
+<p>Drag a window to the edge of your Mac's screen and it moves onto the iPhone. Keep a document or a chat there, and free up space on your MacBook.</p>
+<p>It works in landscape too: the screen resizes to match the orientation, and the frontmost window resizes to fit.</p>
+<figure><img src="/remotist/img/subdisplay-land-en.png" alt="An iPhone in landscape used as a second display for a Mac, showing a Finder window" width="1949" height="980"><figcaption>Second Display mode in landscape (app screen with a sample Mac)</figcaption></figure>
+<p>You can choose which side your iPhone sits on, right or left, from the Remotist Host menu on your Mac.</p>
+<p>You can also touch the windows you move to your iPhone: tap to click, and swipe with one finger to scroll.</p>
+<h2>Controlling a Mac that is somewhere else</h2>
+<p>In Remote Desktop mode, Remotist doesn't squeeze your whole desktop onto the phone. It shows one Mac window at a time, fitted to your iPhone, with a MacBook-layout keyboard and trackpad.</p>
+<figure class="tall"><img src="/remotist/img/window-en.png" alt="Remote Desktop mode showing a Notes window from a Mac, fitted to the iPhone screen" width="1194" height="2222"><figcaption>Remote Desktop mode (app screen with a sample Mac)</figcaption></figure>
+<p>To connect from outside your home, set up a VPN such as Tailscale on both devices.</p>
+<h2>Your data</h2>
+<p>Your data goes directly between your iPhone and your Mac. There is no server in between, no account, no ads, and no usage tracking.</p>
+<h2>Pricing</h2>
+<p>Try every feature free for 7 days from the day you start your trial. You are never charged automatically. After that, keep using Remotist with a one-time in-app purchase ($12.99 in the US; prices vary by country). Remotist Host for Mac is free.</p>
+<div class="dl"><a class="btn" href="https://apps.apple.com/app/remotist/id6839102578?pt=129627174&amp;ct=article-remotist-en&amp;mt=8">View on the App Store</a><a class="btn alt" href="/remotist/en/">About Remotist</a></div>
+<p class="small">Price as of December 2026.</p>
+</section>
+
+{% include footer.html %}
+
+</div>
+<script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>
